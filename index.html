@@ -398,6 +398,8 @@ function renderPicker(sh){
     kids.push(el("h3",{style:"margin:6px 0"}, `Пост в слот ${slotLabel(pk.slot)}`));
     const iso = slotDay(pk.slot);
     const used = new Set(scheduledPosts().map(p=>p.id));
+    const draft = proposedPlan();
+    for (const it of (draft?.items||[])) if (it.post_id) used.add(it.post_id);
     const cand = (S.state.posts||[]).filter(p=>p.status==="Одобрен" && !used.has(p.id) && (!p.target_date || p.target_date===mmdd(iso)));
     const ready = cand.filter(p=>p.image_ready);
     const wait = cand.filter(p=>!p.image_ready);
