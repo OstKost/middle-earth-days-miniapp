@@ -170,9 +170,10 @@ function eveningTime(iso){ return [4,5].includes(wd(iso)) ? "23:00" : "21:30"; }
 function slotTime(key){ if(!key) return ""; const kind=key.slice(-7); if(kind==="morning") return "08:30"; const d=key.slice(0,10); return eveningTime(d); }
 function slotDay(key){ return (key||"").slice(0,10); }
 function slotLabel(key){ if(!key) return ""; const d=slotDay(key); return `${niceDate(d)} · ${slotTime(key)}`; }
-function isBlackout(iso){ const rs=S.state?.meta?.no_publish_ranges||[]; return rs.some(r=>iso>=r[0]&&iso<=r[1]); }
+function metaVal(k){ const m=S.state?.meta||{}; return (m[k] !== undefined ? m[k] : (m.state||{})[k]); }
+function isBlackout(iso){ const rs=metaVal("no_publish_ranges")||[]; return rs.some(r=>iso>=r[0]&&iso<=r[1]); }
 function slotMskDt(key){ const d=slotDay(key), t=slotTime(key); if(!t) return null; return new Date(d+"T"+t+":00+03:00"); }
-function noMorningDates(){ return new Set(S.state?.meta?.no_morning_dates||[]); }
+function noMorningDates(){ return new Set(metaVal("no_morning_dates")||[]); }
 function daySlots(iso){ const out=[]; if(!noMorningDates().has(iso)) out.push(`${iso}_morning`); out.push(`${iso}_evening`); return out; }
 
 function fetchT(url, opts, ms=7000){
