@@ -78,6 +78,17 @@ textarea{width:100%;min-height:84px;border-radius:12px;border:1px solid color-mi
 .hist{font-size:12.5px;color:var(--hint);margin:2px 0}
 .small{font-size:12.5px;color:var(--hint)}
 .ap{font-size:12px;margin-top:4px}
+/* loader: вращающееся Кольцо Всевластья */
+.loader{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle at 50% 38%,#2c2214 0%,#120d07 72%);color:#f3dfa2;padding:24px;text-align:center}
+.loader.off{display:none}
+.ringbox{position:relative;width:190px;height:190px;filter:drop-shadow(0 0 18px rgba(255,170,40,.45))}
+.onering{width:100%;height:100%;animation:ringspin 6.5s linear infinite}
+.loader.error .onering{animation-duration:13s;opacity:.82}
+.ringtext{font:700 9.3px Georgia,"Times New Roman",serif;fill:#2a1404;letter-spacing:.3px}
+@keyframes ringspin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){.onering{animation-duration:22s}}
+.loader-msg{font:600 16px/1.35 Georgia,serif;color:#f6df9d;max-width:290px}
+.loader-sub{font-size:12px;color:#b8a574;max-width:300px;word-break:break-word}
 </style>
 </head>
 <body>
@@ -93,9 +104,32 @@ textarea{width:100%;min-height:84px;border-radius:12px;border:1px solid color-mi
 <main id="main"></main>
 <div class="sheet" id="sheet"></div>
 <div class="toast" id="toast"></div>
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="ringbox">
+    <svg class="onering" viewBox="0 0 220 220" aria-hidden="true">
+      <defs>
+        <linearGradient id="goldring" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fff2b8"/><stop offset=".3" stop-color="#e7b54a"/><stop offset=".55" stop-color="#8f5c16"/><stop offset=".8" stop-color="#f4cf6a"/><stop offset="1" stop-color="#b97a1e"/>
+        </linearGradient>
+        <filter id="ringglow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <path id="ringtextpath" d="M110,110 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/>
+      </defs>
+      <circle cx="110" cy="110" r="87" fill="none" stroke="url(#goldring)" stroke-width="17" filter="url(#ringglow)"/>
+      <circle cx="110" cy="110" r="78.5" fill="none" stroke="#ffe9a6" stroke-opacity=".45" stroke-width="1.2"/>
+      <circle cx="110" cy="110" r="95.5" fill="none" stroke="#ffcf6b" stroke-opacity=".25" stroke-width="1"/>
+      <text class="ringtext"><textPath href="#ringtextpath" startOffset="0">Ash nazg durbatulûk · ash nazg gimbatul · ash nazg thrakatulûk · agh burzum-ishi krimpatul · </textPath></text>
+    </svg>
+  </div>
+  <div class="loader-msg" id="loaderMsg">Загружаю…</div>
+  <div class="loader-sub" id="loaderSub"></div>
+</div>
 <script>
 "use strict";
-const API_URL = "https://kbhlqrnfeaqlqbsoyyvc.supabase.co/functions/v1/me-miniapp";
+const API_URL = (location.hostname.endsWith(".supabase.co") && location.pathname.indexOf("/functions/v1/") === 0)
+  ? location.origin + "/functions/v1/me-miniapp"
+  : "https://kbhlqrnfeaqlqbsoyyvc.supabase.co/functions/v1/me-miniapp";
 const tg = window.Telegram && window.Telegram.WebApp;
 const S = { state: null, tab: "calendar", filter: "На одобрении", open: null, pick: null, planSlot: null,
   imgs: {}, busy: false, err: "", reworkOpen: false, imgReworkOpen: false };
@@ -140,7 +174,23 @@ function slotMskDt(key){ const d=slotDay(key), t=slotTime(key); if(!t) return nu
 function daySlots(iso){ return [`${iso}_morning`, `${iso}_evening`]; }
 
 async function call(op, body={}){
-  const r = await fetch(API_URL, {method:"POST", headers:{"Content-Type":"application/json","X-Telegram-Init-Data": tg ? tg.initData : ""}, body: JSON.stringify({op, ...body})});
+  const init = tg ? tg.initData : "";
+  const payload = JSON.stringify({op, ...body, initData: init});
+  let r;
+  try {
+    r = await fetch(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
+      headers:{"Content-Type":"application/json","X-Telegram-Init-Data": init}, body: payload});
+  } catch(firstErr){
+    // запасной путь без CORS-preflight: initData в теле, простой Content-Type
+    try {
+      r = await fetch(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
+        headers:{"Content-Type":"text/plain;charset=UTF-8"}, body: payload});
+    } catch(secondErr){
+      const e = new Error((secondErr && secondErr.message) || "network");
+      e.detail = (firstErr && firstErr.message) || String(firstErr);
+      throw e;
+    }
+  }
   if (op === "image") { if(!r.ok) throw new Error("image "+r.status); return r.blob(); }
   const j = await r.json().catch(()=>({error:"bad response"}));
   if (!r.ok) throw Object.assign(new Error(j.error || ("HTTP "+r.status)), {status:r.status, reason:j.reason});
@@ -167,7 +217,10 @@ async function load(){
       S.filter = order.find(st => (S.state.posts||[]).some(p => p.status === st)) || "Все";
     }
   }
-  catch(e){ S.err = e.status===401 ? (e.reason==="expired" ? "Сессия устарела — закройте и откройте приложение заново." : "Доступ только для Константина, из Telegram.") : "Нет связи с сервером, повторю…"; }
+  catch(e){
+    S.errDetail = (e && (e.detail ? e.detail + (e.message && e.message !== "network" ? " / " + e.message : "") : e.message)) || "";
+    S.err = e && e.status===401 ? (e.reason==="expired" ? "Сессия устарела — закройте и откройте приложение заново." : "Доступ только для Константина, из Telegram.") : "Нет связи с сервером, повторю…";
+  }
   render();
   clearTimeout(load.t); load.t = setTimeout(load, anyPending() ? 3000 : 15000);
 }
@@ -194,8 +247,19 @@ function workerLine(){
 
 function render(){
   const sub = $("#sub");
-  if (S.err && !S.state) { sub.textContent = S.err; $("#main").replaceChildren(el("div",{class:"empty"}, S.err)); return; }
+  const loader = $("#loader");
+  if (S.err && !S.state) {
+    sub.textContent = S.err;
+    if (loader) {
+      loader.classList.remove("off"); loader.classList.add("error");
+      $("#loaderMsg").textContent = S.err;
+      $("#loaderSub").textContent = S.errDetail || "";
+    }
+    $("#main").replaceChildren(el("div",{class:"empty"}, S.err));
+    return;
+  }
   if (!S.state) return;
+  if (loader) loader.classList.add("off");
   const w = workerLine();
   sub.textContent = (S.err ? S.err + " · " : "") + "обновлено " + fmt(S.state.now);
   const main = $("#main");
@@ -517,7 +581,7 @@ function closeSheet(){ S.open=null; S.pick=null; S.planSlot=null; S.reworkOpen=f
   if (/^(HER|QUO|DAY|HUM)-\d{4}$/.test(qp.get("post")||"")) { S.open = qp.get("post"); S.tab = "backlog"; document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x.dataset.tab==="backlog")); }
 }
 if (tg) { tg.ready(); tg.expand(); tg.BackButton.onClick(closeSheet); try{ tg.setHeaderColor("bg_color"); }catch(e){} }
-if (!tg || !tg.initData) { $("#sub").textContent = "Откройте через бота в Telegram"; $("#main").replaceChildren(el("div",{class:"empty"},"Это админское приложение работает только внутри Telegram: кнопка «Приложение» или «Открыть админку» в @GandalfGrayBot.")); }
+if (!tg || !tg.initData) { $("#sub").textContent = "Откройте через бота в Telegram"; $("#loader").classList.add("off"); $("#main").replaceChildren(el("div",{class:"empty"},"Это админское приложение работает только внутри Telegram: кнопка «Приложение» или «Открыть админку» в @GandalfGrayBot.")); }
 else load();
 </script>
 </body>
