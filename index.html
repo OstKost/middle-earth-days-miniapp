@@ -172,35 +172,38 @@ function slotDay(key){ return (key||"").slice(0,10); }
 function slotLabel(key){ if(!key) return ""; const d=slotDay(key); return `${niceDate(d)} · ${slotTime(key)}`; }
 function isBlackout(iso){ const rs=S.state?.meta?.no_publish_ranges||[]; return rs.some(r=>iso>=r[0]&&iso<=r[1]); }
 function slotMskDt(key){ const d=slotDay(key), t=slotTime(key); if(!t) return null; return new Date(d+"T"+t+":00+03:00"); }
-function daySlots(iso){ return [`${iso}_morning`, `${iso}_evening`]; }
+function noMorningDates(){ return new Set(S.state?.meta?.no_morning_dates||[]); }
+function daySlots(iso){ const out=[]; if(!noMorningDates().has(iso)) out.push(`${iso}_morning`); out.push(`${iso}_evening`); return out; }
 
 function fetchT(url, opts, ms=7000){
   const ctl = new AbortController();
   const timer = setTimeout(()=>ctl.abort(), ms);
   return fetch(url, {...opts, signal: ctl.signal}).finally(()=>clearTimeout(timer));
 }
-async function call(op, body={}){
+async function call(op, body={}, opts={}){
   const init = tg ? tg.initData : "";
   const payload = JSON.stringify({op, ...body, initData: init});
-  let r;
-  try {
-    r = await fetchT(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
-      headers:{"Content-Type":"application/json","X-Telegram-Init-Data": init}, body: payload}, 7000);
-  } catch(firstErr){
-    // запасной путь без CORS-preflight: initData в теле, простой Content-Type
+  const attempts = opts.attempts || 2;
+  const timeout = opts.timeout || (op === "act" ? 9000 : 7000);
+  let lastErr = null;
+  for (let i = 0; i < attempts; i++) {
     try {
-      r = await fetchT(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
-        headers:{"Content-Type":"text/plain;charset=UTF-8"}, body: payload}, 8000);
-    } catch(secondErr){
-      const e = new Error((secondErr && secondErr.message) || "network");
-      e.detail = (firstErr && firstErr.message) || String(firstErr);
-      throw e;
+      // text/plain + initData в теле: простой CORS-запрос без preflight, надёжнее в WebView
+      const r = await fetchT(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
+        headers:{"Content-Type":"text/plain;charset=UTF-8"}, body: payload}, timeout);
+      if (op === "image") { if(!r.ok) throw new Error("image "+r.status); return r.blob(); }
+      const j = await r.json().catch(()=>({error:"bad response"}));
+      if (!r.ok) { const e = Object.assign(new Error(j.error || ("HTTP "+r.status)), {status:r.status, reason:j.reason, http:true}); throw e; }
+      return j;
+    } catch(e) {
+      lastErr = e;
+      if (e && e.http) throw e;
+      if (i < attempts - 1) await new Promise(res => setTimeout(res, 500 + 500 * i));
     }
   }
-  if (op === "image") { if(!r.ok) throw new Error("image "+r.status); return r.blob(); }
-  const j = await r.json().catch(()=>({error:"bad response"}));
-  if (!r.ok) throw Object.assign(new Error(j.error || ("HTTP "+r.status)), {status:r.status, reason:j.reason});
-  return j;
+  const e = new Error((lastErr && (lastErr.name === "AbortError" ? "таймаут, попробуйте ещё раз" : lastErr.message)) || "network");
+  e.detail = (lastErr && lastErr.message) || "";
+  throw e;
 }
 
 function pendingFor(kind, target){
@@ -238,9 +241,9 @@ async function load(){
 async function act(kind, target, action, payload={}){
   if (S.busy) return; S.busy = true;
   try {
-    const r = await call("act", {kind, target, action, payload});
+    const r = await call("act", {kind, target, action, payload}, {attempts:3, timeout:9000});
     haptic("success"); toast(r.duplicate ? "Уже в очереди" : "Принято, применяю…");
-  } catch(e){ haptic("error"); toast("Не получилось: " + e.message); }
+  } catch(e){ haptic("error"); toast("Не получилось: " + e.message + (e.detail && e.detail !== e.message ? " (" + e.detail + ")" : "")); }
   finally { S.busy = false; await load(); }
 }
 function confirmThen(text, fn){ if (tg && tg.showConfirm) tg.showConfirm(text, ok => ok && fn()); else if (confirm(text)) fn(); }
