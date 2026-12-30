@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Хроники Средиземья — админка</title>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 :root{
   --bg:var(--tg-theme-bg-color,#f6f1e7);--bg2:var(--tg-theme-secondary-bg-color,#ece4d3);
@@ -125,11 +124,13 @@ textarea{width:100%;min-height:84px;border-radius:12px;border:1px solid color-mi
   <div class="loader-msg" id="loaderMsg">Загружаю…</div>
   <div class="loader-sub" id="loaderSub"></div>
 </div>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 "use strict";
 const API_URL = (location.hostname.endsWith(".supabase.co") && location.pathname.indexOf("/functions/v1/") === 0)
   ? location.origin + "/functions/v1/me-miniapp"
   : "https://kbhlqrnfeaqlqbsoyyvc.supabase.co/functions/v1/me-miniapp";
+const CACHE_KEY = "me_tma_state_v1";
 const tg = window.Telegram && window.Telegram.WebApp;
 const S = { state: null, tab: "calendar", filter: "На одобрении", open: null, pick: null, planSlot: null,
   imgs: {}, busy: false, err: "", reworkOpen: false, imgReworkOpen: false };
@@ -173,18 +174,23 @@ function isBlackout(iso){ const rs=S.state?.meta?.no_publish_ranges||[]; return 
 function slotMskDt(key){ const d=slotDay(key), t=slotTime(key); if(!t) return null; return new Date(d+"T"+t+":00+03:00"); }
 function daySlots(iso){ return [`${iso}_morning`, `${iso}_evening`]; }
 
+function fetchT(url, opts, ms=7000){
+  const ctl = new AbortController();
+  const timer = setTimeout(()=>ctl.abort(), ms);
+  return fetch(url, {...opts, signal: ctl.signal}).finally(()=>clearTimeout(timer));
+}
 async function call(op, body={}){
   const init = tg ? tg.initData : "";
   const payload = JSON.stringify({op, ...body, initData: init});
   let r;
   try {
-    r = await fetch(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
-      headers:{"Content-Type":"application/json","X-Telegram-Init-Data": init}, body: payload});
+    r = await fetchT(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
+      headers:{"Content-Type":"application/json","X-Telegram-Init-Data": init}, body: payload}, 7000);
   } catch(firstErr){
     // запасной путь без CORS-preflight: initData в теле, простой Content-Type
     try {
-      r = await fetch(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
-        headers:{"Content-Type":"text/plain;charset=UTF-8"}, body: payload});
+      r = await fetchT(API_URL, {method:"POST", credentials:"omit", cache:"no-store",
+        headers:{"Content-Type":"text/plain;charset=UTF-8"}, body: payload}, 8000);
     } catch(secondErr){
       const e = new Error((secondErr && secondErr.message) || "network");
       e.detail = (firstErr && firstErr.message) || String(firstErr);
@@ -209,9 +215,12 @@ function postAtSlot(key){ return scheduledPosts().find(p=>p.slot===key) || null;
 function planItemAtSlot(plan, key){ if(!plan||plan.status!=="proposed") return null; const it=(plan.items||[]).find(i=>i.slot===key && i.post_id); return it?{plan,it}:null; }
 
 async function load(){
+  if (S.loading) return;
+  S.loading = true;
   try {
     const first = !S.state;
-    S.state = await call("state"); S.err = "";
+    S.state = await call("state"); S.err = ""; S.errDetail = "";
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify(S.state)); } catch(e){}
     if (first && !(S.state.posts||[]).some(p => p.status === S.filter)) {
       const order = ["На одобрении","На доработке","Одобрен","В плане","Отложен","Опубликован"];
       S.filter = order.find(st => (S.state.posts||[]).some(p => p.status === st)) || "Все";
@@ -221,6 +230,7 @@ async function load(){
     S.errDetail = (e && (e.detail ? e.detail + (e.message && e.message !== "network" ? " / " + e.message : "") : e.message)) || "";
     S.err = e && e.status===401 ? (e.reason==="expired" ? "Сессия устарела — закройте и откройте приложение заново." : "Доступ только для Константина, из Telegram.") : "Нет связи с сервером, повторю…";
   }
+  S.loading = false;
   render();
   clearTimeout(load.t); load.t = setTimeout(load, anyPending() ? 3000 : 15000);
 }
@@ -581,6 +591,8 @@ function closeSheet(){ S.open=null; S.pick=null; S.planSlot=null; S.reworkOpen=f
   if (/^(HER|QUO|DAY|HUM)-\d{4}$/.test(qp.get("post")||"")) { S.open = qp.get("post"); S.tab = "backlog"; document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x.dataset.tab==="backlog")); }
 }
 if (tg) { tg.ready(); tg.expand(); tg.BackButton.onClick(closeSheet); try{ tg.setHeaderColor("bg_color"); }catch(e){} }
+{ try { const raw = localStorage.getItem(CACHE_KEY); const c = raw ? JSON.parse(raw) : null;
+    if (c && Array.isArray(c.posts) && c.posts.length) { S.state = c; render(); } } catch(e){} }
 if (!tg || !tg.initData) { $("#sub").textContent = "Откройте через бота в Telegram"; $("#loader").classList.add("off"); $("#main").replaceChildren(el("div",{class:"empty"},"Это админское приложение работает только внутри Telegram: кнопка «Приложение» или «Открыть админку» в @GandalfGrayBot.")); }
 else load();
 </script>
