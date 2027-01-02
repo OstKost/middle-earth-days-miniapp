@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Календари Средиземья</title>
-<meta name="description" content="Подписные календари Средиземья: события канона по календарю Шира и реальные даты Дж. Р. Р. Толкина. Добавьте .ics-фид в календарь телефона.">
+<meta name="description" content="Подписные календари Средиземья: события канона (пересчитаны из календаря Шира в григорианский) и реальные даты Дж. Р. Р. Толкина. Добавьте .ics-фид в календарь телефона.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Календари Средиземья">
 <meta property="og:description" content="События канона и реальные даты Толкина — подписка в календарь телефона в один клик.">
@@ -120,6 +120,7 @@ function renderUpcoming(){
     ...Object.entries(S.data.calendars).map(([k,c]) =>
       el("button",{class:"chip"+(S.on[k]?" on":""), onclick:()=>{ S.on[k]=!S.on[k]; render(); }},
         el("span",{class:"dot"}), c.short))));
+  out.push(el("div",{class:"hint"},"Даты канона пересчитаны из календаря Шира в григорианский (9 января по Ширу ≈ 1 января). Исходная дата по Ширу указана в карточке."));
   if (!rows.length) out.push(el("div",{class:"empty"},"В ближайшие 4 месяца событий нет. Попробуйте включить оба календаря."));
   let lastDay = "";
   for (const {ev, d} of rows){
@@ -138,7 +139,8 @@ function renderUpcoming(){
         daysDiff(d)<=7 ? el("span",{class:"soon"}, "скоро") : null),
       el("div",{class:"title"}, ev.title),
       el("div",{class:"summary"}, ev.summary),
-      el("div",{class:"meta"}, "Источник: " + ev.source + (ev.calendar==="lore" ? " · дата по календарю Шира (показана условно день-в-день)" : ""))));
+      ev.calendar==="lore" && ev.shire ? el("div",{class:"meta",style:"color:var(--link);margin-bottom:3px"}, `По календарю Шира: ${ev.shire.label} · ${ev.shire.iso} (в григорианском — ${d.getDate()} ${MON[d.getMonth()]})`) : null,
+      el("div",{class:"meta"}, "Источник: " + ev.source)));
   }
   return out;
 }
