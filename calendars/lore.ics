@@ -1,0 +1,711 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiddleEarthDays//Kalendari Sredizemya prototype//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Канон Средиземья — Хроники Среди
+ земья
+X-WR-CALDESC:События Войны Кольца и истории Ср
+ едиземья по датам календаря Шира (как в @M
+ iddleEarthDays).
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:lore-0922-birthdays-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270922T090000
+DTEND:20270922T091500
+SUMMARY:Канон · Дни рождения Бильбо и Фродо ·
+  ТЭ 3001 / 3018
+DESCRIPTION:Прощальный пир Бильбо в 3001 году: Ко
+ льцо переходит к Фродо. В 3018-м — 128-й день 
+ рождения Бильбо и 50-летие Фродо\; вечером
+  назгул достигают Сарн-брода.\n\nИсточник:
+  Прил. B\; ВК.\nДата по календарю Шира (Shire-rec
+ koning). В календаре телефона показана усло
+ вно в тот же день/месяц\; это не григориан
+ ский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Дни рождения Бильбо и Фродо 
+ · ТЭ 3001 / 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0923-departure-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270923T090000
+DTEND:20270923T091500
+SUMMARY:Канон · Фродо покидает Бэг Энд · ТЭ 301
+ 8
+DESCRIPTION:Четверо назгул входят в Шир до зар
+ и\; Камул ночью приходит в Хоббитон\; Фрод
+ о\, Сэм и Пиппин уходят из Бэг Энда.\n\nИсто
+ чник: Прил. B.\nДата по календарю Шира (Shire-r
+ eckoning). В календаре телефона показана усл
+ овно в тот же день/месяц\; это не григориа
+ нский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Фродо покидает Бэг Энд · ТЭ 3
+ 018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0929-bree-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270929T090000
+DTEND:20270929T091500
+SUMMARY:Канон · Встреча с Арагорном в Бри · Т
+ Э 3018
+DESCRIPTION:Фродо ночью приходит в Бри и встре
+ чает Бродяжника — Арагорна\, сына Аратор
+ на.\n\nИсточник: Прил. B.\nДата по календарю 
+ Шира (Shire-reckoning). В календаре телефона пок
+ азана условно в тот же день/месяц\; это не
+  григорианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Встреча с Арагорном в Бри · 
+ ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-1020-bruinen-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271020T090000
+DTEND:20271020T091500
+SUMMARY:Канон · Брод через Бруинен · ТЭ 3018
+DESCRIPTION:Бегство к броду\; Элронд и Гэндальф
+  поднимают паводок\, и кони назгул погиба
+ ют в воде.\n\nИсточник: Прил. B\; ВК.\nДата по 
+ календарю Шира (Shire-reckoning). В календаре те
+ лефона показана условно в тот же день/ме
+ сяц\; это не григорианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Брод через Бруинен · ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-1025-council-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271025T090000
+DTEND:20271025T091500
+SUMMARY:Канон · Совет Элронда · ТЭ 3018
+DESCRIPTION:На Совете в Ривенделле решено унич
+ тожить Единое Кольцо в Ородруине.\n\nИсто
+ чник: Прил. B\; ВК.\nДата по календарю Шира (
+ Shire-reckoning). В календаре телефона показана 
+ условно в тот же день/месяц\; это не григо
+ рианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Совет Элронда · ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-1225-rivendell-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271225T090000
+DTEND:20271225T091500
+SUMMARY:Канон · Братство выходит из Ривендел
+ ла · ТЭ 3018
+DESCRIPTION:На закате Братство Кольца покидае
+ т Ривенделл и начинает путь на юг.\n\nИсто
+ чник: Прил. B.\nДата по календарю Шира (Shire-r
+ eckoning). В календаре телефона показана усл
+ овно в тот же день/месяц\; это не григориа
+ нский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Братство выходит из Ривенде
+ лла · ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0113-moria-gates-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270113T090000
+DTEND:20270113T091500
+SUMMARY:Канон · Западные врата Мории · ТЭ 3019
+DESCRIPTION:На рассвете — нападение варгов\; к 
+ ночи Братство у западных врат Мории\; Гол
+ лум начинает выслеживать Кольценосца.\n\n
+ Источник: Прил. B.\nДата по календарю Шира 
+ (Shire-reckoning). В календаре телефона показана
+  условно в тот же день/месяц\; это не григ
+ орианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Западные врата Мории · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0115-khazad-dum-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270115T090000
+DTEND:20270115T091500
+SUMMARY:Канон · Мост Казад-дума · ТЭ 3019
+DESCRIPTION:Гэндальф сражается с балрогом на м
+ осту и падает в бездну\; к поздней ночи Бр
+ атство достигает Нимродели.\n\nИсточник: 
+ Прил. B.\nДата по календарю Шира (Shire-reckoning).
+  В календаре телефона показана условно в
+  тот же день/месяц\; это не григорианский 
+ эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Мост Казад-дума · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0125-balrog-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270125T090000
+DTEND:20270125T091500
+SUMMARY:Канон · Гибель Гэндальфа на Зиракзиг
+ иле · ТЭ 3019
+DESCRIPTION:Гэндальф низвергает балрога и сам 
+ умирает\; тело лежит на вершине.\n\nИсточн
+ ик: Прил. B.\nДата по календарю Шира (Shire-recko
+ ning). В календаре телефона показана услов
+ но в тот же день/месяц\; это не григорианс
+ кий эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Гибель Гэндальфа на Зиракзи
+ гиле · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0226-boromir-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270226T090000
+DTEND:20270226T091500
+SUMMARY:Канон · Распад Братства и гибель Бор
+ омира · ТЭ 3019
+DESCRIPTION:Мерри и Пиппин в плену\; Фродо и Сэм
+  уходят на восток\; Арагорн вечером начин
+ ает погоню за орками.\n\nИсточник: Прил. B.\n
+ Дата по календарю Шира (Shire-reckoning). В кален
+ даре телефона показана условно в тот же 
+ день/месяц\; это не григорианский эквива
+ лент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Распад Братства и гибель Бо
+ ромира · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0303-hornburg-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270303T090000
+DTEND:20270303T091500
+SUMMARY:Канон · Битва при Хорнбурге · ТЭ 3019
+DESCRIPTION:Теоден отходит в Хельмову Падь\; на
+ чинается битва при Хорнбурге\; энты заве
+ ршают разорение Изенгарда.\n\nИсточник: П
+ рил. B.\nДата по календарю Шира (Shire-reckoning). 
+ В календаре телефона показана условно в 
+ тот же день/месяц\; это не григорианский 
+ эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Битва при Хорнбурге · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0315-pelennor-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270315T090000
+DTEND:20270315T091500
+SUMMARY:Канон · Битва на Пеленнорских полях 
+ · ТЭ 3019
+DESCRIPTION:Король-чародей сокрушает врата Ми
+ нас Тирита\; Денетор сжигает себя\; на рас
+ свете приходит помощь Рохана\; гибнет Те
+ оден\; Эовин и Мерри ранят Короля-чародея
+ \; Арагорн поднимает знамя Арвен.\n\nИсточ
+ ник: Прил. B.\nДата по календарю Шира (Shire-rec
+ koning). В календаре телефона показана усло
+ вно в тот же день/месяц\; это не григориан
+ ский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Битва на Пеленнорских полях
+  · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0325-ring-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270325T090000
+DTEND:20270325T091500
+SUMMARY:Канон · Падение Саурона · ТЭ 3019
+DESCRIPTION:Фродо и Сэм достигают Саммат Наур\;
+  Голлум падает в Огненную расселину вмес
+ те с Кольцом\; Барад-дур разрушен.\n\nИсточ
+ ник: ВК\; Прил. B.\nДата по календарю Шира (Sh
+ ire-reckoning). В календаре телефона показана у
+ словно в тот же день/месяц\; это не григор
+ ианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Падение Саурона · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0501-coronation-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270501T090000
+DTEND:20270501T091500
+SUMMARY:Канон · Коронование Элессара · ТЭ 3019
+DESCRIPTION:Коронование короля Элессара в Мин
+ ас Тирите\; Элронд и Арвен выезжают из Ри
+ венделла.\n\nИсточник: Прил. B.\nДата по кал
+ ендарю Шира (Shire-reckoning). В календаре телеф
+ она показана условно в тот же день/месяц\
+ ; это не григорианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Коронование Элессара · ТЭ 301
+ 9
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0625-white-tree-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270625T090000
+DTEND:20270625T091500
+SUMMARY:Канон · Саженец Белого Древа · ТЭ 3019
+DESCRIPTION:Король Элессар находит саженец Бе
+ лого Древа в горах Миндоллуина.\n\nИсточн
+ ик: Прил. B.\nДата по календарю Шира (Shire-recko
+ ning). В календаре телефона показана услов
+ но в тот же день/месяц\; это не григорианс
+ кий эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Саженец Белого Древа · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0929-grey-havens-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270929T090000
+DTEND:20270929T091500
+SUMMARY:Канон · Кольценосцы отплывают из Сер
+ ых Гаваней · ТЭ 3021
+DESCRIPTION:Фродо\, Бильбо\, Гэндальф\, Элронд\, 
+ Галадриэль и Кирдан уходят на Запад\; фак
+ тический конец Третьей эпохи.\n\nИсточник
+ : Прил. B.\nДата по календарю Шира (Shire-reckoning
+ ). В календаре телефона показана условно 
+ в тот же день/месяц\; это не григориански
+ й эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Кольценосцы отплывают из Се
+ рых Гаваней · ТЭ 3021
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0922-birthdays-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280922T090000
+DTEND:20280922T091500
+SUMMARY:Канон · Дни рождения Бильбо и Фродо ·
+  ТЭ 3001 / 3018
+DESCRIPTION:Прощальный пир Бильбо в 3001 году: Ко
+ льцо переходит к Фродо. В 3018-м — 128-й день 
+ рождения Бильбо и 50-летие Фродо\; вечером
+  назгул достигают Сарн-брода.\n\nИсточник:
+  Прил. B\; ВК.\nДата по календарю Шира (Shire-rec
+ koning). В календаре телефона показана усло
+ вно в тот же день/месяц\; это не григориан
+ ский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Дни рождения Бильбо и Фродо 
+ · ТЭ 3001 / 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0923-departure-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280923T090000
+DTEND:20280923T091500
+SUMMARY:Канон · Фродо покидает Бэг Энд · ТЭ 301
+ 8
+DESCRIPTION:Четверо назгул входят в Шир до зар
+ и\; Камул ночью приходит в Хоббитон\; Фрод
+ о\, Сэм и Пиппин уходят из Бэг Энда.\n\nИсто
+ чник: Прил. B.\nДата по календарю Шира (Shire-r
+ eckoning). В календаре телефона показана усл
+ овно в тот же день/месяц\; это не григориа
+ нский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Фродо покидает Бэг Энд · ТЭ 3
+ 018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0929-bree-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280929T090000
+DTEND:20280929T091500
+SUMMARY:Канон · Встреча с Арагорном в Бри · Т
+ Э 3018
+DESCRIPTION:Фродо ночью приходит в Бри и встре
+ чает Бродяжника — Арагорна\, сына Аратор
+ на.\n\nИсточник: Прил. B.\nДата по календарю 
+ Шира (Shire-reckoning). В календаре телефона пок
+ азана условно в тот же день/месяц\; это не
+  григорианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Встреча с Арагорном в Бри · 
+ ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-1020-bruinen-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281020T090000
+DTEND:20281020T091500
+SUMMARY:Канон · Брод через Бруинен · ТЭ 3018
+DESCRIPTION:Бегство к броду\; Элронд и Гэндальф
+  поднимают паводок\, и кони назгул погиба
+ ют в воде.\n\nИсточник: Прил. B\; ВК.\nДата по 
+ календарю Шира (Shire-reckoning). В календаре те
+ лефона показана условно в тот же день/ме
+ сяц\; это не григорианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Брод через Бруинен · ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-1025-council-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281025T090000
+DTEND:20281025T091500
+SUMMARY:Канон · Совет Элронда · ТЭ 3018
+DESCRIPTION:На Совете в Ривенделле решено унич
+ тожить Единое Кольцо в Ородруине.\n\nИсто
+ чник: Прил. B\; ВК.\nДата по календарю Шира (
+ Shire-reckoning). В календаре телефона показана 
+ условно в тот же день/месяц\; это не григо
+ рианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Совет Элронда · ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-1225-rivendell-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281225T090000
+DTEND:20281225T091500
+SUMMARY:Канон · Братство выходит из Ривендел
+ ла · ТЭ 3018
+DESCRIPTION:На закате Братство Кольца покидае
+ т Ривенделл и начинает путь на юг.\n\nИсто
+ чник: Прил. B.\nДата по календарю Шира (Shire-r
+ eckoning). В календаре телефона показана усл
+ овно в тот же день/месяц\; это не григориа
+ нский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Братство выходит из Ривенде
+ лла · ТЭ 3018
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0113-moria-gates-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280113T090000
+DTEND:20280113T091500
+SUMMARY:Канон · Западные врата Мории · ТЭ 3019
+DESCRIPTION:На рассвете — нападение варгов\; к 
+ ночи Братство у западных врат Мории\; Гол
+ лум начинает выслеживать Кольценосца.\n\n
+ Источник: Прил. B.\nДата по календарю Шира 
+ (Shire-reckoning). В календаре телефона показана
+  условно в тот же день/месяц\; это не григ
+ орианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Западные врата Мории · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0115-khazad-dum-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280115T090000
+DTEND:20280115T091500
+SUMMARY:Канон · Мост Казад-дума · ТЭ 3019
+DESCRIPTION:Гэндальф сражается с балрогом на м
+ осту и падает в бездну\; к поздней ночи Бр
+ атство достигает Нимродели.\n\nИсточник: 
+ Прил. B.\nДата по календарю Шира (Shire-reckoning).
+  В календаре телефона показана условно в
+  тот же день/месяц\; это не григорианский 
+ эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Мост Казад-дума · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0125-balrog-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280125T090000
+DTEND:20280125T091500
+SUMMARY:Канон · Гибель Гэндальфа на Зиракзиг
+ иле · ТЭ 3019
+DESCRIPTION:Гэндальф низвергает балрога и сам 
+ умирает\; тело лежит на вершине.\n\nИсточн
+ ик: Прил. B.\nДата по календарю Шира (Shire-recko
+ ning). В календаре телефона показана услов
+ но в тот же день/месяц\; это не григорианс
+ кий эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Гибель Гэндальфа на Зиракзи
+ гиле · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0226-boromir-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280226T090000
+DTEND:20280226T091500
+SUMMARY:Канон · Распад Братства и гибель Бор
+ омира · ТЭ 3019
+DESCRIPTION:Мерри и Пиппин в плену\; Фродо и Сэм
+  уходят на восток\; Арагорн вечером начин
+ ает погоню за орками.\n\nИсточник: Прил. B.\n
+ Дата по календарю Шира (Shire-reckoning). В кален
+ даре телефона показана условно в тот же 
+ день/месяц\; это не григорианский эквива
+ лент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Распад Братства и гибель Бо
+ ромира · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0303-hornburg-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280303T090000
+DTEND:20280303T091500
+SUMMARY:Канон · Битва при Хорнбурге · ТЭ 3019
+DESCRIPTION:Теоден отходит в Хельмову Падь\; на
+ чинается битва при Хорнбурге\; энты заве
+ ршают разорение Изенгарда.\n\nИсточник: П
+ рил. B.\nДата по календарю Шира (Shire-reckoning). 
+ В календаре телефона показана условно в 
+ тот же день/месяц\; это не григорианский 
+ эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Битва при Хорнбурге · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0315-pelennor-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280315T090000
+DTEND:20280315T091500
+SUMMARY:Канон · Битва на Пеленнорских полях 
+ · ТЭ 3019
+DESCRIPTION:Король-чародей сокрушает врата Ми
+ нас Тирита\; Денетор сжигает себя\; на рас
+ свете приходит помощь Рохана\; гибнет Те
+ оден\; Эовин и Мерри ранят Короля-чародея
+ \; Арагорн поднимает знамя Арвен.\n\nИсточ
+ ник: Прил. B.\nДата по календарю Шира (Shire-rec
+ koning). В календаре телефона показана усло
+ вно в тот же день/месяц\; это не григориан
+ ский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Битва на Пеленнорских полях
+  · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0325-ring-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280325T090000
+DTEND:20280325T091500
+SUMMARY:Канон · Падение Саурона · ТЭ 3019
+DESCRIPTION:Фродо и Сэм достигают Саммат Наур\;
+  Голлум падает в Огненную расселину вмес
+ те с Кольцом\; Барад-дур разрушен.\n\nИсточ
+ ник: ВК\; Прил. B.\nДата по календарю Шира (Sh
+ ire-reckoning). В календаре телефона показана у
+ словно в тот же день/месяц\; это не григор
+ ианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Падение Саурона · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0501-coronation-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280501T090000
+DTEND:20280501T091500
+SUMMARY:Канон · Коронование Элессара · ТЭ 3019
+DESCRIPTION:Коронование короля Элессара в Мин
+ ас Тирите\; Элронд и Арвен выезжают из Ри
+ венделла.\n\nИсточник: Прил. B.\nДата по кал
+ ендарю Шира (Shire-reckoning). В календаре телеф
+ она показана условно в тот же день/месяц\
+ ; это не григорианский эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Коронование Элессара · ТЭ 301
+ 9
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0625-white-tree-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280625T090000
+DTEND:20280625T091500
+SUMMARY:Канон · Саженец Белого Древа · ТЭ 3019
+DESCRIPTION:Король Элессар находит саженец Бе
+ лого Древа в горах Миндоллуина.\n\nИсточн
+ ик: Прил. B.\nДата по календарю Шира (Shire-recko
+ ning). В календаре телефона показана услов
+ но в тот же день/месяц\; это не григорианс
+ кий эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Саженец Белого Древа · ТЭ 3019
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lore-0929-grey-havens-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280929T090000
+DTEND:20280929T091500
+SUMMARY:Канон · Кольценосцы отплывают из Сер
+ ых Гаваней · ТЭ 3021
+DESCRIPTION:Фродо\, Бильбо\, Гэндальф\, Элронд\, 
+ Галадриэль и Кирдан уходят на Запад\; фак
+ тический конец Третьей эпохи.\n\nИсточник
+ : Прил. B.\nДата по календарю Шира (Shire-reckoning
+ ). В календаре телефона показана условно 
+ в тот же день/месяц\; это не григориански
+ й эквивалент.
+CATEGORIES:КАНОН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Канон: Кольценосцы отплывают из Се
+ рых Гаваней · ТЭ 3021
+END:VALARM
+END:VEVENT
+END:VCALENDAR
