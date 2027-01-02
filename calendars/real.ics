@@ -1,0 +1,618 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiddleEarthDays//Kalendari Sredizemya prototype//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Реальный Толкин — Хроники Средиз
+ емья
+X-WR-CALDESC:Даты жизни Дж. Р. Р. Толкина\, выход
+ а книг и экранизаций.
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:real-0103-birth-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270103T090000
+DTEND:20270103T091500
+SUMMARY:Толкин · Рождение Дж. Р. Р. Толкина · 18
+ 92
+DESCRIPTION:Джон Рональд Руэл Толкин родился в
+  Блумфонтейне (Оранжевая Свободная Респ
+ ублика\, ныне ЮАР).\n\nИсточник: Tolkien Gateway\, J.
+ R.R. Tolkien Timeline\; The Tolkien Society Timeline.\nГод: 1892.\nhttp
+ s://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Рождение Дж. Р. Р. Толкина · 
+ 1892
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0101-cbe-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270101T090000
+DTEND:20270101T091500
+SUMMARY:Толкин · Толкин — командор ордена Бр
+ итанской империи (CBE) · 1972
+DESCRIPTION:В новогоднем списке наград Толкин 
+ удостоен звания командора ордена Британ
+ ской империи.\n\nИсточник: The Tolkien Society Timeline
+ .\nГод: 1972.\nhttps://www.tolkiensociety.org/discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Толкин — командор ордена Б
+ ританской империи (CBE) · 1972
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0322-wedding-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270322T090000
+DTEND:20270322T091500
+SUMMARY:Толкин · Свадьба Толкина и Эдит Брэт
+ т · 1916
+DESCRIPTION:Джон Рональд и Эдит Брэтт венчаютс
+ я в Уорике\; вскоре Толкин отправится во 
+ Францию.\n\nИсточник: The Tolkien Society Timeline\; Tolkie
+ n Gateway\, Edith Tolkien.\nГод: 1916.\nhttps://www.tolkiensociety.org/
+ discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Свадьба Толкина и Эдит Брэ
+ тт · 1916
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0701-somme-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270701T090000
+DTEND:20270701T091500
+SUMMARY:Толкин · Начало битвы на Сомме · 1916
+DESCRIPTION:Толкин служит офицером связи в 11-м 
+ батальоне ланкаширских фузилёров на Сом
+ ме с июля по октябрь 1916 года.\n\nИсточник: T
+ he Tolkien Society Timeline\; Imperial War Museums.\nГод: 1916.\nhttps:
+ //www.tolkiensociety.org/discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Начало битвы на Сомме · 1916
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0729-fotr-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270729T090000
+DTEND:20270729T091500
+SUMMARY:Толкин · «Братство Кольца» — первое 
+ издание · 1954
+DESCRIPTION:George Allen & Unwin публикует первый том «
+ Властелина колец» в Великобритании.\n\nИс
+ точник: Tolkien Gateway\, The Lord of the Rings\; J.R.R. Tolkien Tim
+ eline.\nГод: 1954.\nhttps://tolkiengateway.net/wiki/J.R.R._Tolkien_Time
+ line
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Братство Кольца» — перво
+ е издание · 1954
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0902-death-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270902T090000
+DTEND:20270902T091500
+SUMMARY:Толкин · Смерть Дж. Р. Р. Толкина · 1973
+DESCRIPTION:Толкин умирает в Борнмуте в возрас
+ те 81 года\; похоронен в Оксфорде рядом с Э
+ дит.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeline\; T
+ he Tolkien Estate.\nГод: 1973.\nhttps://tolkiengateway.net/wiki/J.R.R._
+ Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Смерть Дж. Р. Р. Толкина · 1973
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0915-silmarillion-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270915T090000
+DTEND:20270915T091500
+SUMMARY:Толкин · «Сильмариллион» — первое и
+ здание · 1977
+DESCRIPTION:Посмертно выходит «Сильмариллион
+ » под редакцией Кристофера Толкина (George A
+ llen & Unwin).\n\nИсточник: Tolkien Gateway\, The Silmarillion\; T
+ he Tolkien Society Timeline.\nГод: 1977.\nhttps://tolkiengateway.net/wi
+ ki/The_Silmarillion
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Сильмариллион» — первое 
+ издание · 1977
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0921-hobbit-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20270921T090000
+DTEND:20270921T091500
+SUMMARY:Толкин · «Хоббит» — первое издание ·
+  1937
+DESCRIPTION:George Allen & Unwin публикует «Хоббита»\; к
+ нигу ждёт успех\, и издатель просит продо
+ лжение.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeli
+ ne\; The Tolkien Society Timeline.\nГод: 1937.\nhttps://tolkiengateway.
+ net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Хоббит» — первое издание 
+ · 1937
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1002-unfinished-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271002T090000
+DTEND:20271002T091500
+SUMMARY:Толкин · «Неоконченные предания» — 
+ первое издание · 1980
+DESCRIPTION:Выходит сборник «Unfinished Tales of Númenor an
+ d Middle-earth» под редакцией Кристофера Толки
+ на.\n\nИсточник: The Tolkien Society Timeline.\nГод: 1980.\nh
+ ttps://www.tolkiensociety.org/discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Неоконченные предания» —
+  первое издание · 1980
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1010-farmer-giles-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271020T090000
+DTEND:20271020T091500
+SUMMARY:Толкин · «Фермер Джайлс из Хэма» · 1949
+DESCRIPTION:Выходит сказка «Farmer Giles of Ham» с иллю
+ страциями Полин Бэйнс.\n\nИсточник: Tolkien Boo
+ ks Database\, First Published\; The Tolkien Society\, Books by Tolkien.\n
+ Год: 1949.\nhttps://www.tolkiensociety.org/discover/books-by-tolkien
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Фермер Джайлс из Хэма» · 19
+ 49
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1020-rotk-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271020T090000
+DTEND:20271020T091500
+SUMMARY:Толкин · «Возвращение короля» — пер
+ вое издание · 1955
+DESCRIPTION:Завершающий том «Властелина колец
+ » выходит в Великобритании с приложения
+ ми и картами.\n\nИсточник: Tolkien Gateway\, The Lord of
+  the Rings\; J.R.R. Tolkien Timeline.\nГод: 1955.\nhttps://tolkiengatew
+ ay.net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Возвращение короля» — пе
+ рвое издание · 1955
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1027-second-edition-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271027T090000
+DTEND:20271027T091500
+SUMMARY:Толкин · Второе издание «Властелина 
+ колец» · 1966
+DESCRIPTION:Выходит второе\, пересмотренное из
+ дание романа\; в него включено «Предисло
+ вие ко второму изданию».\n\nИсточник: Tolkien 
+ Gateway\, 1966.\nГод: 1966.\nhttps://tolkiengateway.net/wiki/1966
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Второе издание «Властелин
+ а колец» · 1966
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1111-tt-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271111T090000
+DTEND:20271111T091500
+SUMMARY:Толкин · «Две крепости» — первое изд
+ ание · 1954
+DESCRIPTION:В Великобритании выходит второй т
+ ом «Властелина колец».\n\nИсточник: Tolkien Gat
+ eway\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nГод: 1954.\nht
+ tps://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Две крепости» — первое из
+ дание · 1954
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1115-bakshi-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271115T090000
+DTEND:20271115T091500
+SUMMARY:Толкин · Анимационный «Властелин ко
+ лец» Ральфа Бакши · 1978
+DESCRIPTION:В США выходит полнометражный аним
+ ационный фильм Ральфа Бакши по первому т
+ ому и началу второго.\n\nИсточник: The Tolkien So
+ ciety Timeline.\nГод: 1978.\nhttps://www.tolkiensociety.org/discover/ti
+ meline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Анимационный «Властелин к
+ олец» Ральфа Бакши · 1978
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1129-edith-2027@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20271129T090000
+DTEND:20271129T091500
+SUMMARY:Толкин · Смерть Эдит Толкин · 1971
+DESCRIPTION:Эдит Мэри Толкин умирает в Борнмут
+ е в возрасте 82 лет\; на надгробии начерта
+ но имя «Лутиэн».\n\nИсточник: The Tolkien Estate Time
+ line\; Tolkien Gateway\, Edith Tolkien.\nГод: 1971.\nhttps://www.tolkie
+ nestate.com/life/timeline-1950-2018
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Смерть Эдит Толкин · 1971
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0103-birth-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280103T090000
+DTEND:20280103T091500
+SUMMARY:Толкин · Рождение Дж. Р. Р. Толкина · 18
+ 92
+DESCRIPTION:Джон Рональд Руэл Толкин родился в
+  Блумфонтейне (Оранжевая Свободная Респ
+ ублика\, ныне ЮАР).\n\nИсточник: Tolkien Gateway\, J.
+ R.R. Tolkien Timeline\; The Tolkien Society Timeline.\nГод: 1892.\nhttp
+ s://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Рождение Дж. Р. Р. Толкина · 
+ 1892
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0101-cbe-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280101T090000
+DTEND:20280101T091500
+SUMMARY:Толкин · Толкин — командор ордена Бр
+ итанской империи (CBE) · 1972
+DESCRIPTION:В новогоднем списке наград Толкин 
+ удостоен звания командора ордена Британ
+ ской империи.\n\nИсточник: The Tolkien Society Timeline
+ .\nГод: 1972.\nhttps://www.tolkiensociety.org/discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Толкин — командор ордена Б
+ ританской империи (CBE) · 1972
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0322-wedding-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280322T090000
+DTEND:20280322T091500
+SUMMARY:Толкин · Свадьба Толкина и Эдит Брэт
+ т · 1916
+DESCRIPTION:Джон Рональд и Эдит Брэтт венчаютс
+ я в Уорике\; вскоре Толкин отправится во 
+ Францию.\n\nИсточник: The Tolkien Society Timeline\; Tolkie
+ n Gateway\, Edith Tolkien.\nГод: 1916.\nhttps://www.tolkiensociety.org/
+ discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Свадьба Толкина и Эдит Брэ
+ тт · 1916
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0701-somme-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280701T090000
+DTEND:20280701T091500
+SUMMARY:Толкин · Начало битвы на Сомме · 1916
+DESCRIPTION:Толкин служит офицером связи в 11-м 
+ батальоне ланкаширских фузилёров на Сом
+ ме с июля по октябрь 1916 года.\n\nИсточник: T
+ he Tolkien Society Timeline\; Imperial War Museums.\nГод: 1916.\nhttps:
+ //www.tolkiensociety.org/discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Начало битвы на Сомме · 1916
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0729-fotr-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280729T090000
+DTEND:20280729T091500
+SUMMARY:Толкин · «Братство Кольца» — первое 
+ издание · 1954
+DESCRIPTION:George Allen & Unwin публикует первый том «
+ Властелина колец» в Великобритании.\n\nИс
+ точник: Tolkien Gateway\, The Lord of the Rings\; J.R.R. Tolkien Tim
+ eline.\nГод: 1954.\nhttps://tolkiengateway.net/wiki/J.R.R._Tolkien_Time
+ line
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Братство Кольца» — перво
+ е издание · 1954
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0902-death-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280902T090000
+DTEND:20280902T091500
+SUMMARY:Толкин · Смерть Дж. Р. Р. Толкина · 1973
+DESCRIPTION:Толкин умирает в Борнмуте в возрас
+ те 81 года\; похоронен в Оксфорде рядом с Э
+ дит.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeline\; T
+ he Tolkien Estate.\nГод: 1973.\nhttps://tolkiengateway.net/wiki/J.R.R._
+ Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Смерть Дж. Р. Р. Толкина · 1973
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0915-silmarillion-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280915T090000
+DTEND:20280915T091500
+SUMMARY:Толкин · «Сильмариллион» — первое и
+ здание · 1977
+DESCRIPTION:Посмертно выходит «Сильмариллион
+ » под редакцией Кристофера Толкина (George A
+ llen & Unwin).\n\nИсточник: Tolkien Gateway\, The Silmarillion\; T
+ he Tolkien Society Timeline.\nГод: 1977.\nhttps://tolkiengateway.net/wi
+ ki/The_Silmarillion
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Сильмариллион» — первое 
+ издание · 1977
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-0921-hobbit-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20280921T090000
+DTEND:20280921T091500
+SUMMARY:Толкин · «Хоббит» — первое издание ·
+  1937
+DESCRIPTION:George Allen & Unwin публикует «Хоббита»\; к
+ нигу ждёт успех\, и издатель просит продо
+ лжение.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeli
+ ne\; The Tolkien Society Timeline.\nГод: 1937.\nhttps://tolkiengateway.
+ net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Хоббит» — первое издание 
+ · 1937
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1002-unfinished-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281002T090000
+DTEND:20281002T091500
+SUMMARY:Толкин · «Неоконченные предания» — 
+ первое издание · 1980
+DESCRIPTION:Выходит сборник «Unfinished Tales of Númenor an
+ d Middle-earth» под редакцией Кристофера Толки
+ на.\n\nИсточник: The Tolkien Society Timeline.\nГод: 1980.\nh
+ ttps://www.tolkiensociety.org/discover/timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Неоконченные предания» —
+  первое издание · 1980
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1010-farmer-giles-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281020T090000
+DTEND:20281020T091500
+SUMMARY:Толкин · «Фермер Джайлс из Хэма» · 1949
+DESCRIPTION:Выходит сказка «Farmer Giles of Ham» с иллю
+ страциями Полин Бэйнс.\n\nИсточник: Tolkien Boo
+ ks Database\, First Published\; The Tolkien Society\, Books by Tolkien.\n
+ Год: 1949.\nhttps://www.tolkiensociety.org/discover/books-by-tolkien
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Фермер Джайлс из Хэма» · 19
+ 49
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1020-rotk-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281020T090000
+DTEND:20281020T091500
+SUMMARY:Толкин · «Возвращение короля» — пер
+ вое издание · 1955
+DESCRIPTION:Завершающий том «Властелина колец
+ » выходит в Великобритании с приложения
+ ми и картами.\n\nИсточник: Tolkien Gateway\, The Lord of
+  the Rings\; J.R.R. Tolkien Timeline.\nГод: 1955.\nhttps://tolkiengatew
+ ay.net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Возвращение короля» — пе
+ рвое издание · 1955
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1027-second-edition-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281027T090000
+DTEND:20281027T091500
+SUMMARY:Толкин · Второе издание «Властелина 
+ колец» · 1966
+DESCRIPTION:Выходит второе\, пересмотренное из
+ дание романа\; в него включено «Предисло
+ вие ко второму изданию».\n\nИсточник: Tolkien 
+ Gateway\, 1966.\nГод: 1966.\nhttps://tolkiengateway.net/wiki/1966
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Второе издание «Властелин
+ а колец» · 1966
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1111-tt-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281111T090000
+DTEND:20281111T091500
+SUMMARY:Толкин · «Две крепости» — первое изд
+ ание · 1954
+DESCRIPTION:В Великобритании выходит второй т
+ ом «Властелина колец».\n\nИсточник: Tolkien Gat
+ eway\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nГод: 1954.\nht
+ tps://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: «Две крепости» — первое из
+ дание · 1954
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1115-bakshi-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281115T090000
+DTEND:20281115T091500
+SUMMARY:Толкин · Анимационный «Властелин ко
+ лец» Ральфа Бакши · 1978
+DESCRIPTION:В США выходит полнометражный аним
+ ационный фильм Ральфа Бакши по первому т
+ ому и началу второго.\n\nИсточник: The Tolkien So
+ ciety Timeline.\nГод: 1978.\nhttps://www.tolkiensociety.org/discover/ti
+ meline
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Анимационный «Властелин к
+ олец» Ральфа Бакши · 1978
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:real-1129-edith-2028@calendars.middleearthdays
+DTSTAMP:20270102T130359Z
+DTSTART:20281129T090000
+DTEND:20281129T091500
+SUMMARY:Толкин · Смерть Эдит Толкин · 1971
+DESCRIPTION:Эдит Мэри Толкин умирает в Борнмут
+ е в возрасте 82 лет\; на надгробии начерта
+ но имя «Лутиэн».\n\nИсточник: The Tolkien Estate Time
+ line\; Tolkien Gateway\, Edith Tolkien.\nГод: 1971.\nhttps://www.tolkie
+ nestate.com/life/timeline-1950-2018
+CATEGORIES:ТОЛКИН
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT0M
+DESCRIPTION:Толкин: Смерть Эдит Толкин · 1971
+END:VALARM
+END:VEVENT
+END:VCALENDAR
