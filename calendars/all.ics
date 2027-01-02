@@ -11,19 +11,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 UID:lore-0922-birthdays-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270922T090000
-DTEND:20270922T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270914T090000
+DTEND:20270914T091500
 SUMMARY:Канон · Дни рождения Бильбо и Фродо ·
   ТЭ 3001 / 3018
 DESCRIPTION:Прощальный пир Бильбо в 3001 году: Ко
  льцо переходит к Фродо. В 3018-м — 128-й день 
  рождения Бильбо и 50-летие Фродо\; вечером
-  назгул достигают Сарн-брода.\n\nИсточник:
-  Прил. B\; ВК.\nДата по календарю Шира (Shire-rec
- koning). В календаре телефона показана усло
- вно в тот же день/месяц\; это не григориан
- ский эквивалент.
+  назгул достигают Сарн-брода.\n\nПо календ
+ арю Шира: 22 сентября (Halimath)\, ТЭ 3001\; ТЭ 3018-09
+ -22.\nВ григорианском календаре: 14 сентябр
+ я (пересчёт по Приложению D: 9 января по Ши
+ ру ≈ 1 января\; Шир опережает наш календа
+ рь примерно на 8–10 дней).\nИсточник: Прил. 
+ B\; ВК.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -35,18 +37,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0923-departure-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270923T090000
-DTEND:20270923T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270915T090000
+DTEND:20270915T091500
 SUMMARY:Канон · Фродо покидает Бэг Энд · ТЭ 301
  8
 DESCRIPTION:Четверо назгул входят в Шир до зар
  и\; Камул ночью приходит в Хоббитон\; Фрод
- о\, Сэм и Пиппин уходят из Бэг Энда.\n\nИсто
- чник: Прил. B.\nДата по календарю Шира (Shire-r
- eckoning). В календаре телефона показана усл
- овно в тот же день/месяц\; это не григориа
- нский эквивалент.
+ о\, Сэм и Пиппин уходят из Бэг Энда.\n\nПо к
+ алендарю Шира: 23 сентября (Halimath)\, ТЭ 3018-09-2
+ 3.\nВ григорианском календаре: 15 сентября 
+ (пересчёт по Приложению D: 9 января по Шир
+ у ≈ 1 января\; Шир опережает наш календар
+ ь примерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -58,17 +61,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0929-bree-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270929T090000
-DTEND:20270929T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270921T090000
+DTEND:20270921T091500
 SUMMARY:Канон · Встреча с Арагорном в Бри · Т
  Э 3018
 DESCRIPTION:Фродо ночью приходит в Бри и встре
  чает Бродяжника — Арагорна\, сына Аратор
- на.\n\nИсточник: Прил. B.\nДата по календарю 
- Шира (Shire-reckoning). В календаре телефона пок
- азана условно в тот же день/месяц\; это не
-  григорианский эквивалент.
+ на.\n\nПо календарю Шира: 29 сентября (Halimath)\
+ , ТЭ 3018-09-29.\nВ григорианском календаре: 21 
+ сентября (пересчёт по Приложению D: 9 янва
+ ря по Ширу ≈ 1 января\; Шир опережает наш 
+ календарь примерно на 8–10 дней).\nИсточни
+ к: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -80,16 +85,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-1020-bruinen-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20271020T090000
-DTEND:20271020T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20271012T090000
+DTEND:20271012T091500
 SUMMARY:Канон · Брод через Бруинен · ТЭ 3018
 DESCRIPTION:Бегство к броду\; Элронд и Гэндальф
   поднимают паводок\, и кони назгул погиба
- ют в воде.\n\nИсточник: Прил. B\; ВК.\nДата по 
- календарю Шира (Shire-reckoning). В календаре те
- лефона показана условно в тот же день/ме
- сяц\; это не григорианский эквивалент.
+ ют в воде.\n\nПо календарю Шира: 20 октября (
+ Winterfilth)\, ТЭ 3018-10-20.\nВ григорианском кален
+ даре: 12 октября (пересчёт по Приложению D:
+  9 января по Ширу ≈ 1 января\; Шир опережае
+ т наш календарь примерно на 8–10 дней).\nИс
+ точник: Прил. B\; ВК.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -100,16 +107,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-1025-council-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20271025T090000
-DTEND:20271025T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20271017T090000
+DTEND:20271017T091500
 SUMMARY:Канон · Совет Элронда · ТЭ 3018
 DESCRIPTION:На Совете в Ривенделле решено унич
- тожить Единое Кольцо в Ородруине.\n\nИсто
- чник: Прил. B\; ВК.\nДата по календарю Шира (
- Shire-reckoning). В календаре телефона показана 
- условно в тот же день/месяц\; это не григо
- рианский эквивалент.
+ тожить Единое Кольцо в Ородруине.\n\nПо ка
+ лендарю Шира: 25 октября (Winterfilth)\, ТЭ 3018-10-25
+ .\nВ григорианском календаре: 17 октября (п
+ ересчёт по Приложению D: 9 января по Ширу 
+ ≈ 1 января\; Шир опережает наш календарь 
+ примерно на 8–10 дней).\nИсточник: Прил. B\; 
+ ВК.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -120,17 +129,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-1225-rivendell-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20271225T090000
-DTEND:20271225T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20271216T090000
+DTEND:20271216T091500
 SUMMARY:Канон · Братство выходит из Ривендел
  ла · ТЭ 3018
 DESCRIPTION:На закате Братство Кольца покидае
- т Ривенделл и начинает путь на юг.\n\nИсто
- чник: Прил. B.\nДата по календарю Шира (Shire-r
- eckoning). В календаре телефона показана усл
- овно в тот же день/месяц\; это не григориа
- нский эквивалент.
+ т Ривенделл и начинает путь на юг.\n\nПо ка
+ лендарю Шира: 25 декабря (Foreyule)\, ТЭ 3018-12-25.\n
+ В григорианском календаре: 16 декабря (пе
+ ресчёт по Приложению D: 9 января по Ширу ≈
+  1 января\; Шир опережает наш календарь пр
+ имерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -142,17 +152,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0113-moria-gates-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270113T090000
-DTEND:20270113T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270105T090000
+DTEND:20270105T091500
 SUMMARY:Канон · Западные врата Мории · ТЭ 3019
 DESCRIPTION:На рассвете — нападение варгов\; к 
  ночи Братство у западных врат Мории\; Гол
  лум начинает выслеживать Кольценосца.\n\n
- Источник: Прил. B.\nДата по календарю Шира 
- (Shire-reckoning). В календаре телефона показана
-  условно в тот же день/месяц\; это не григ
- орианский эквивалент.
+ По календарю Шира: 13 января (Afteryule)\, ТЭ 3019-
+ 01-13.\nВ григорианском календаре: 5 января (
+ пересчёт по Приложению D: 9 января по Ширу
+  ≈ 1 января\; Шир опережает наш календарь 
+ примерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -163,17 +174,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0115-khazad-dum-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270115T090000
-DTEND:20270115T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270107T090000
+DTEND:20270107T091500
 SUMMARY:Канон · Мост Казад-дума · ТЭ 3019
 DESCRIPTION:Гэндальф сражается с балрогом на м
  осту и падает в бездну\; к поздней ночи Бр
- атство достигает Нимродели.\n\nИсточник: 
- Прил. B.\nДата по календарю Шира (Shire-reckoning).
-  В календаре телефона показана условно в
-  тот же день/месяц\; это не григорианский 
- эквивалент.
+ атство достигает Нимродели.\n\nПо календа
+ рю Шира: 15 января (Afteryule)\, ТЭ 3019-01-15.\nВ григ
+ орианском календаре: 7 января (пересчёт п
+ о Приложению D: 9 января по Ширу ≈ 1 января
+ \; Шир опережает наш календарь примерно н
+ а 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -184,17 +196,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0125-balrog-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270125T090000
-DTEND:20270125T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270117T090000
+DTEND:20270117T091500
 SUMMARY:Канон · Гибель Гэндальфа на Зиракзиг
  иле · ТЭ 3019
 DESCRIPTION:Гэндальф низвергает балрога и сам 
- умирает\; тело лежит на вершине.\n\nИсточн
- ик: Прил. B.\nДата по календарю Шира (Shire-recko
- ning). В календаре телефона показана услов
- но в тот же день/месяц\; это не григорианс
- кий эквивалент.
+ умирает\; тело лежит на вершине.\n\nПо кале
+ ндарю Шира: 25 января (Afteryule)\, ТЭ 3019-01-25.\nВ г
+ ригорианском календаре: 17 января (пересч
+ ёт по Приложению D: 9 января по Ширу ≈ 1 ян
+ варя\; Шир опережает наш календарь приме
+ рно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -206,18 +219,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0226-boromir-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270226T090000
-DTEND:20270226T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270217T090000
+DTEND:20270217T091500
 SUMMARY:Канон · Распад Братства и гибель Бор
  омира · ТЭ 3019
 DESCRIPTION:Мерри и Пиппин в плену\; Фродо и Сэм
   уходят на восток\; Арагорн вечером начин
- ает погоню за орками.\n\nИсточник: Прил. B.\n
- Дата по календарю Шира (Shire-reckoning). В кален
- даре телефона показана условно в тот же 
- день/месяц\; это не григорианский эквива
- лент.
+ ает погоню за орками.\n\nПо календарю Шира
+ : 26 февраля (Solmath)\, ТЭ 3019-02-26.\nВ григорианс
+ ком календаре: 17 февраля (пересчёт по При
+ ложению D: 9 января по Ширу ≈ 1 января\; Шир
+  опережает наш календарь примерно на 8–10
+  дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -229,17 +243,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0303-hornburg-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270303T090000
-DTEND:20270303T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270224T090000
+DTEND:20270224T091500
 SUMMARY:Канон · Битва при Хорнбурге · ТЭ 3019
 DESCRIPTION:Теоден отходит в Хельмову Падь\; на
  чинается битва при Хорнбурге\; энты заве
- ршают разорение Изенгарда.\n\nИсточник: П
- рил. B.\nДата по календарю Шира (Shire-reckoning). 
- В календаре телефона показана условно в 
- тот же день/месяц\; это не григорианский 
- эквивалент.
+ ршают разорение Изенгарда.\n\nПо календар
+ ю Шира: 3 марта (Rethe)\, ТЭ 3019-03-03.\nВ григориа
+ нском календаре: 24 февраля (пересчёт по П
+ риложению D: 9 января по Ширу ≈ 1 января\; Ш
+ ир опережает наш календарь примерно на 8
+ –10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -250,20 +265,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0315-pelennor-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270315T090000
-DTEND:20270315T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270308T090000
+DTEND:20270308T091500
 SUMMARY:Канон · Битва на Пеленнорских полях 
  · ТЭ 3019
 DESCRIPTION:Король-чародей сокрушает врата Ми
  нас Тирита\; Денетор сжигает себя\; на рас
  свете приходит помощь Рохана\; гибнет Те
  оден\; Эовин и Мерри ранят Короля-чародея
- \; Арагорн поднимает знамя Арвен.\n\nИсточ
- ник: Прил. B.\nДата по календарю Шира (Shire-rec
- koning). В календаре телефона показана усло
- вно в тот же день/месяц\; это не григориан
- ский эквивалент.
+ \; Арагорн поднимает знамя Арвен.\n\nПо кал
+ ендарю Шира: 15 марта (Rethe)\, ТЭ 3019-03-15.\nВ гри
+ горианском календаре: 8 марта (пересчёт п
+ о Приложению D: 9 января по Ширу ≈ 1 января
+ \; Шир опережает наш календарь примерно н
+ а 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -275,17 +291,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0325-ring-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270325T090000
-DTEND:20270325T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270318T090000
+DTEND:20270318T091500
 SUMMARY:Канон · Падение Саурона · ТЭ 3019
 DESCRIPTION:Фродо и Сэм достигают Саммат Наур\;
   Голлум падает в Огненную расселину вмес
- те с Кольцом\; Барад-дур разрушен.\n\nИсточ
- ник: ВК\; Прил. B.\nДата по календарю Шира (Sh
- ire-reckoning). В календаре телефона показана у
- словно в тот же день/месяц\; это не григор
- ианский эквивалент.
+ те с Кольцом\; Барад-дур разрушен.\n\nПо ка
+ лендарю Шира: 25 марта (Rethe)\, ТЭ 3019-03-25.\nВ гр
+ игорианском календаре: 18 марта (пересчёт
+  по Приложению D: 9 января по Ширу ≈ 1 янва
+ ря\; Шир опережает наш календарь примерн
+ о на 8–10 дней).\nИсточник: ВК\; Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -296,16 +313,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0501-coronation-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270501T090000
-DTEND:20270501T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270423T090000
+DTEND:20270423T091500
 SUMMARY:Канон · Коронование Элессара · ТЭ 3019
 DESCRIPTION:Коронование короля Элессара в Мин
  ас Тирите\; Элронд и Арвен выезжают из Ри
- венделла.\n\nИсточник: Прил. B.\nДата по кал
- ендарю Шира (Shire-reckoning). В календаре телеф
- она показана условно в тот же день/месяц\
- ; это не григорианский эквивалент.
+ венделла.\n\nПо календарю Шира: 1 мая (Thrimidge
+ )\, ТЭ 3019-05-01.\nВ григорианском календаре: 23
+  апреля (пересчёт по Приложению D: 9 январ
+ я по Ширу ≈ 1 января\; Шир опережает наш к
+ алендарь примерно на 8–10 дней).\nИсточник
+ : Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -317,16 +336,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0625-white-tree-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270625T090000
-DTEND:20270625T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270616T090000
+DTEND:20270616T091500
 SUMMARY:Канон · Саженец Белого Древа · ТЭ 3019
 DESCRIPTION:Король Элессар находит саженец Бе
- лого Древа в горах Миндоллуина.\n\nИсточн
- ик: Прил. B.\nДата по календарю Шира (Shire-recko
- ning). В календаре телефона показана услов
- но в тот же день/месяц\; это не григорианс
- кий эквивалент.
+ лого Древа в горах Миндоллуина.\n\nПо кале
+ ндарю Шира: 25 июня (Forelithe)\, ТЭ 3019-06-25.\nВ гри
+ горианском календаре: 16 июня (пересчёт п
+ о Приложению D: 9 января по Ширу ≈ 1 января
+ \; Шир опережает наш календарь примерно н
+ а 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -337,18 +357,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0929-grey-havens-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20270929T090000
-DTEND:20270929T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20270921T090000
+DTEND:20270921T091500
 SUMMARY:Канон · Кольценосцы отплывают из Сер
  ых Гаваней · ТЭ 3021
 DESCRIPTION:Фродо\, Бильбо\, Гэндальф\, Элронд\, 
  Галадриэль и Кирдан уходят на Запад\; фак
- тический конец Третьей эпохи.\n\nИсточник
- : Прил. B.\nДата по календарю Шира (Shire-reckoning
- ). В календаре телефона показана условно 
- в тот же день/месяц\; это не григориански
- й эквивалент.
+ тический конец Третьей эпохи.\n\nПо кален
+ дарю Шира: 29 сентября (Halimath)\, ТЭ 3021-09-29.\nВ 
+ григорианском календаре: 21 сентября (пер
+ есчёт по Приложению D: 9 января по Ширу ≈ 1
+  января\; Шир опережает наш календарь при
+ мерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -360,15 +381,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0103-birth-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270103T090000
 DTEND:20270103T091500
 SUMMARY:Толкин · Рождение Дж. Р. Р. Толкина · 18
  92
 DESCRIPTION:Джон Рональд Руэл Толкин родился в
   Блумфонтейне (Оранжевая Свободная Респ
- ублика\, ныне ЮАР).\n\nИсточник: Tolkien Gateway\, J.
- R.R. Tolkien Timeline\; The Tolkien Society Timeline.\nГод: 1892.\nhttp
+ ублика\, ныне ЮАР).\n\nГод: 1892.\nИсточник: Tolki
+ en Gateway\, J.R.R. Tolkien Timeline\; The Tolkien Society Timeline.\nhttp
  s://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -381,15 +402,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0101-cbe-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270101T090000
 DTEND:20270101T091500
 SUMMARY:Толкин · Толкин — командор ордена Бр
  итанской империи (CBE) · 1972
 DESCRIPTION:В новогоднем списке наград Толкин 
  удостоен звания командора ордена Британ
- ской империи.\n\nИсточник: The Tolkien Society Timeline
- .\nГод: 1972.\nhttps://www.tolkiensociety.org/discover/timeline
+ ской империи.\n\nГод: 1972.\nИсточник: The Tolkien S
+ ociety Timeline.\nhttps://www.tolkiensociety.org/discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -401,15 +422,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0322-wedding-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270322T090000
 DTEND:20270322T091500
 SUMMARY:Толкин · Свадьба Толкина и Эдит Брэт
  т · 1916
 DESCRIPTION:Джон Рональд и Эдит Брэтт венчаютс
  я в Уорике\; вскоре Толкин отправится во 
- Францию.\n\nИсточник: The Tolkien Society Timeline\; Tolkie
- n Gateway\, Edith Tolkien.\nГод: 1916.\nhttps://www.tolkiensociety.org/
+ Францию.\n\nГод: 1916.\nИсточник: The Tolkien Society Ti
+ meline\; Tolkien Gateway\, Edith Tolkien.\nhttps://www.tolkiensociety.org/
  discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -422,14 +443,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0701-somme-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270701T090000
 DTEND:20270701T091500
 SUMMARY:Толкин · Начало битвы на Сомме · 1916
 DESCRIPTION:Толкин служит офицером связи в 11-м 
  батальоне ланкаширских фузилёров на Сом
- ме с июля по октябрь 1916 года.\n\nИсточник: T
- he Tolkien Society Timeline\; Imperial War Museums.\nГод: 1916.\nhttps:
+ ме с июля по октябрь 1916 года.\n\nГод: 1916.\nИс
+ точник: The Tolkien Society Timeline\; Imperial War Museums.\nhttps:
  //www.tolkiensociety.org/discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -441,15 +462,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0729-fotr-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270729T090000
 DTEND:20270729T091500
 SUMMARY:Толкин · «Братство Кольца» — первое 
  издание · 1954
 DESCRIPTION:George Allen & Unwin публикует первый том «
- Властелина колец» в Великобритании.\n\nИс
- точник: Tolkien Gateway\, The Lord of the Rings\; J.R.R. Tolkien Tim
- eline.\nГод: 1954.\nhttps://tolkiengateway.net/wiki/J.R.R._Tolkien_Time
+ Властелина колец» в Великобритании.\n\nГо
+ д: 1954.\nИсточник: Tolkien Gateway\, The Lord of the Rings\; J.R
+ .R. Tolkien Timeline.\nhttps://tolkiengateway.net/wiki/J.R.R._Tolkien_Time
  line
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -462,14 +483,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0902-death-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270902T090000
 DTEND:20270902T091500
 SUMMARY:Толкин · Смерть Дж. Р. Р. Толкина · 1973
 DESCRIPTION:Толкин умирает в Борнмуте в возрас
  те 81 года\; похоронен в Оксфорде рядом с Э
- дит.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeline\; T
- he Tolkien Estate.\nГод: 1973.\nhttps://tolkiengateway.net/wiki/J.R.R._
+ дит.\n\nГод: 1973.\nИсточник: Tolkien Gateway\, J.R.R. Tolki
+ en Timeline\; The Tolkien Estate.\nhttps://tolkiengateway.net/wiki/J.R.R._
  Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -481,15 +502,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0915-silmarillion-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270915T090000
 DTEND:20270915T091500
 SUMMARY:Толкин · «Сильмариллион» — первое и
  здание · 1977
 DESCRIPTION:Посмертно выходит «Сильмариллион
  » под редакцией Кристофера Толкина (George A
- llen & Unwin).\n\nИсточник: Tolkien Gateway\, The Silmarillion\; T
- he Tolkien Society Timeline.\nГод: 1977.\nhttps://tolkiengateway.net/wi
+ llen & Unwin).\n\nГод: 1977.\nИсточник: Tolkien Gateway\, The S
+ ilmarillion\; The Tolkien Society Timeline.\nhttps://tolkiengateway.net/wi
  ki/The_Silmarillion
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -502,15 +523,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0921-hobbit-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20270921T090000
 DTEND:20270921T091500
 SUMMARY:Толкин · «Хоббит» — первое издание ·
   1937
 DESCRIPTION:George Allen & Unwin публикует «Хоббита»\; к
  нигу ждёт успех\, и издатель просит продо
- лжение.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeli
- ne\; The Tolkien Society Timeline.\nГод: 1937.\nhttps://tolkiengateway.
+ лжение.\n\nГод: 1937.\nИсточник: Tolkien Gateway\, J.R.R.
+  Tolkien Timeline\; The Tolkien Society Timeline.\nhttps://tolkiengateway.
  net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -523,14 +544,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1002-unfinished-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271002T090000
 DTEND:20271002T091500
 SUMMARY:Толкин · «Неоконченные предания» — 
  первое издание · 1980
 DESCRIPTION:Выходит сборник «Unfinished Tales of Númenor an
  d Middle-earth» под редакцией Кристофера Толки
- на.\n\nИсточник: The Tolkien Society Timeline.\nГод: 1980.\nh
+ на.\n\nГод: 1980.\nИсточник: The Tolkien Society Timeline.\nh
  ttps://www.tolkiensociety.org/discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -543,14 +564,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1010-farmer-giles-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271020T090000
 DTEND:20271020T091500
 SUMMARY:Толкин · «Фермер Джайлс из Хэма» · 1949
 DESCRIPTION:Выходит сказка «Farmer Giles of Ham» с иллю
- страциями Полин Бэйнс.\n\nИсточник: Tolkien Boo
- ks Database\, First Published\; The Tolkien Society\, Books by Tolkien.\n
- Год: 1949.\nhttps://www.tolkiensociety.org/discover/books-by-tolkien
+ страциями Полин Бэйнс.\n\nГод: 1949.\nИсточни
+ к: Tolkien Books Database\, First Published\; The Tolkien Society\, Books
+  by Tolkien.\nhttps://www.tolkiensociety.org/discover/books-by-tolkien
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -562,15 +583,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1020-rotk-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271020T090000
 DTEND:20271020T091500
 SUMMARY:Толкин · «Возвращение короля» — пер
  вое издание · 1955
 DESCRIPTION:Завершающий том «Властелина колец
  » выходит в Великобритании с приложения
- ми и картами.\n\nИсточник: Tolkien Gateway\, The Lord of
-  the Rings\; J.R.R. Tolkien Timeline.\nГод: 1955.\nhttps://tolkiengatew
+ ми и картами.\n\nГод: 1955.\nИсточник: Tolkien Gatewa
+ y\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nhttps://tolkiengatew
  ay.net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -583,15 +604,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1027-second-edition-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271027T090000
 DTEND:20271027T091500
 SUMMARY:Толкин · Второе издание «Властелина 
  колец» · 1966
 DESCRIPTION:Выходит второе\, пересмотренное из
  дание романа\; в него включено «Предисло
- вие ко второму изданию».\n\nИсточник: Tolkien 
- Gateway\, 1966.\nГод: 1966.\nhttps://tolkiengateway.net/wiki/1966
+ вие ко второму изданию».\n\nГод: 1966.\nИсточ
+ ник: Tolkien Gateway\, 1966.\nhttps://tolkiengateway.net/wiki/1966
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -603,14 +624,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1111-tt-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271111T090000
 DTEND:20271111T091500
 SUMMARY:Толкин · «Две крепости» — первое изд
  ание · 1954
 DESCRIPTION:В Великобритании выходит второй т
- ом «Властелина колец».\n\nИсточник: Tolkien Gat
- eway\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nГод: 1954.\nht
+ ом «Властелина колец».\n\nГод: 1954.\nИсточни
+ к: Tolkien Gateway\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nht
  tps://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -623,15 +644,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1115-bakshi-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271115T090000
 DTEND:20271115T091500
 SUMMARY:Толкин · Анимационный «Властелин ко
  лец» Ральфа Бакши · 1978
 DESCRIPTION:В США выходит полнометражный аним
  ационный фильм Ральфа Бакши по первому т
- ому и началу второго.\n\nИсточник: The Tolkien So
- ciety Timeline.\nГод: 1978.\nhttps://www.tolkiensociety.org/discover/ti
+ ому и началу второго.\n\nГод: 1978.\nИсточник:
+  The Tolkien Society Timeline.\nhttps://www.tolkiensociety.org/discover/ti
  meline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -644,14 +665,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1129-edith-2027@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20271129T090000
 DTEND:20271129T091500
 SUMMARY:Толкин · Смерть Эдит Толкин · 1971
 DESCRIPTION:Эдит Мэри Толкин умирает в Борнмут
  е в возрасте 82 лет\; на надгробии начерта
- но имя «Лутиэн».\n\nИсточник: The Tolkien Estate Time
- line\; Tolkien Gateway\, Edith Tolkien.\nГод: 1971.\nhttps://www.tolkie
+ но имя «Лутиэн».\n\nГод: 1971.\nИсточник: The Tolk
+ ien Estate Timeline\; Tolkien Gateway\, Edith Tolkien.\nhttps://www.tolkie
  nestate.com/life/timeline-1950-2018
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -663,19 +684,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0922-birthdays-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280922T090000
-DTEND:20280922T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280914T090000
+DTEND:20280914T091500
 SUMMARY:Канон · Дни рождения Бильбо и Фродо ·
   ТЭ 3001 / 3018
 DESCRIPTION:Прощальный пир Бильбо в 3001 году: Ко
  льцо переходит к Фродо. В 3018-м — 128-й день 
  рождения Бильбо и 50-летие Фродо\; вечером
-  назгул достигают Сарн-брода.\n\nИсточник:
-  Прил. B\; ВК.\nДата по календарю Шира (Shire-rec
- koning). В календаре телефона показана усло
- вно в тот же день/месяц\; это не григориан
- ский эквивалент.
+  назгул достигают Сарн-брода.\n\nПо календ
+ арю Шира: 22 сентября (Halimath)\, ТЭ 3001\; ТЭ 3018-09
+ -22.\nВ григорианском календаре: 14 сентябр
+ я (пересчёт по Приложению D: 9 января по Ши
+ ру ≈ 1 января\; Шир опережает наш календа
+ рь примерно на 8–10 дней).\nИсточник: Прил. 
+ B\; ВК.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -687,18 +710,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0923-departure-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280923T090000
-DTEND:20280923T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280915T090000
+DTEND:20280915T091500
 SUMMARY:Канон · Фродо покидает Бэг Энд · ТЭ 301
  8
 DESCRIPTION:Четверо назгул входят в Шир до зар
  и\; Камул ночью приходит в Хоббитон\; Фрод
- о\, Сэм и Пиппин уходят из Бэг Энда.\n\nИсто
- чник: Прил. B.\nДата по календарю Шира (Shire-r
- eckoning). В календаре телефона показана усл
- овно в тот же день/месяц\; это не григориа
- нский эквивалент.
+ о\, Сэм и Пиппин уходят из Бэг Энда.\n\nПо к
+ алендарю Шира: 23 сентября (Halimath)\, ТЭ 3018-09-2
+ 3.\nВ григорианском календаре: 15 сентября 
+ (пересчёт по Приложению D: 9 января по Шир
+ у ≈ 1 января\; Шир опережает наш календар
+ ь примерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -710,17 +734,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0929-bree-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280929T090000
-DTEND:20280929T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280921T090000
+DTEND:20280921T091500
 SUMMARY:Канон · Встреча с Арагорном в Бри · Т
  Э 3018
 DESCRIPTION:Фродо ночью приходит в Бри и встре
  чает Бродяжника — Арагорна\, сына Аратор
- на.\n\nИсточник: Прил. B.\nДата по календарю 
- Шира (Shire-reckoning). В календаре телефона пок
- азана условно в тот же день/месяц\; это не
-  григорианский эквивалент.
+ на.\n\nПо календарю Шира: 29 сентября (Halimath)\
+ , ТЭ 3018-09-29.\nВ григорианском календаре: 21 
+ сентября (пересчёт по Приложению D: 9 янва
+ ря по Ширу ≈ 1 января\; Шир опережает наш 
+ календарь примерно на 8–10 дней).\nИсточни
+ к: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -732,16 +758,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-1020-bruinen-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20281020T090000
-DTEND:20281020T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20281012T090000
+DTEND:20281012T091500
 SUMMARY:Канон · Брод через Бруинен · ТЭ 3018
 DESCRIPTION:Бегство к броду\; Элронд и Гэндальф
   поднимают паводок\, и кони назгул погиба
- ют в воде.\n\nИсточник: Прил. B\; ВК.\nДата по 
- календарю Шира (Shire-reckoning). В календаре те
- лефона показана условно в тот же день/ме
- сяц\; это не григорианский эквивалент.
+ ют в воде.\n\nПо календарю Шира: 20 октября (
+ Winterfilth)\, ТЭ 3018-10-20.\nВ григорианском кален
+ даре: 12 октября (пересчёт по Приложению D:
+  9 января по Ширу ≈ 1 января\; Шир опережае
+ т наш календарь примерно на 8–10 дней).\nИс
+ точник: Прил. B\; ВК.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -752,16 +780,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-1025-council-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20281025T090000
-DTEND:20281025T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20281017T090000
+DTEND:20281017T091500
 SUMMARY:Канон · Совет Элронда · ТЭ 3018
 DESCRIPTION:На Совете в Ривенделле решено унич
- тожить Единое Кольцо в Ородруине.\n\nИсто
- чник: Прил. B\; ВК.\nДата по календарю Шира (
- Shire-reckoning). В календаре телефона показана 
- условно в тот же день/месяц\; это не григо
- рианский эквивалент.
+ тожить Единое Кольцо в Ородруине.\n\nПо ка
+ лендарю Шира: 25 октября (Winterfilth)\, ТЭ 3018-10-25
+ .\nВ григорианском календаре: 17 октября (п
+ ересчёт по Приложению D: 9 января по Ширу 
+ ≈ 1 января\; Шир опережает наш календарь 
+ примерно на 8–10 дней).\nИсточник: Прил. B\; 
+ ВК.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -772,17 +802,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-1225-rivendell-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20281225T090000
-DTEND:20281225T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20281216T090000
+DTEND:20281216T091500
 SUMMARY:Канон · Братство выходит из Ривендел
  ла · ТЭ 3018
 DESCRIPTION:На закате Братство Кольца покидае
- т Ривенделл и начинает путь на юг.\n\nИсто
- чник: Прил. B.\nДата по календарю Шира (Shire-r
- eckoning). В календаре телефона показана усл
- овно в тот же день/месяц\; это не григориа
- нский эквивалент.
+ т Ривенделл и начинает путь на юг.\n\nПо ка
+ лендарю Шира: 25 декабря (Foreyule)\, ТЭ 3018-12-25.\n
+ В григорианском календаре: 16 декабря (пе
+ ресчёт по Приложению D: 9 января по Ширу ≈
+  1 января\; Шир опережает наш календарь пр
+ имерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -794,17 +825,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0113-moria-gates-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280113T090000
-DTEND:20280113T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280105T090000
+DTEND:20280105T091500
 SUMMARY:Канон · Западные врата Мории · ТЭ 3019
 DESCRIPTION:На рассвете — нападение варгов\; к 
  ночи Братство у западных врат Мории\; Гол
  лум начинает выслеживать Кольценосца.\n\n
- Источник: Прил. B.\nДата по календарю Шира 
- (Shire-reckoning). В календаре телефона показана
-  условно в тот же день/месяц\; это не григ
- орианский эквивалент.
+ По календарю Шира: 13 января (Afteryule)\, ТЭ 3019-
+ 01-13.\nВ григорианском календаре: 5 января (
+ пересчёт по Приложению D: 9 января по Ширу
+  ≈ 1 января\; Шир опережает наш календарь 
+ примерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -815,17 +847,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0115-khazad-dum-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280115T090000
-DTEND:20280115T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280107T090000
+DTEND:20280107T091500
 SUMMARY:Канон · Мост Казад-дума · ТЭ 3019
 DESCRIPTION:Гэндальф сражается с балрогом на м
  осту и падает в бездну\; к поздней ночи Бр
- атство достигает Нимродели.\n\nИсточник: 
- Прил. B.\nДата по календарю Шира (Shire-reckoning).
-  В календаре телефона показана условно в
-  тот же день/месяц\; это не григорианский 
- эквивалент.
+ атство достигает Нимродели.\n\nПо календа
+ рю Шира: 15 января (Afteryule)\, ТЭ 3019-01-15.\nВ григ
+ орианском календаре: 7 января (пересчёт п
+ о Приложению D: 9 января по Ширу ≈ 1 января
+ \; Шир опережает наш календарь примерно н
+ а 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -836,17 +869,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0125-balrog-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280125T090000
-DTEND:20280125T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280117T090000
+DTEND:20280117T091500
 SUMMARY:Канон · Гибель Гэндальфа на Зиракзиг
  иле · ТЭ 3019
 DESCRIPTION:Гэндальф низвергает балрога и сам 
- умирает\; тело лежит на вершине.\n\nИсточн
- ик: Прил. B.\nДата по календарю Шира (Shire-recko
- ning). В календаре телефона показана услов
- но в тот же день/месяц\; это не григорианс
- кий эквивалент.
+ умирает\; тело лежит на вершине.\n\nПо кале
+ ндарю Шира: 25 января (Afteryule)\, ТЭ 3019-01-25.\nВ г
+ ригорианском календаре: 17 января (пересч
+ ёт по Приложению D: 9 января по Ширу ≈ 1 ян
+ варя\; Шир опережает наш календарь приме
+ рно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -858,18 +892,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0226-boromir-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280226T090000
-DTEND:20280226T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280217T090000
+DTEND:20280217T091500
 SUMMARY:Канон · Распад Братства и гибель Бор
  омира · ТЭ 3019
 DESCRIPTION:Мерри и Пиппин в плену\; Фродо и Сэм
   уходят на восток\; Арагорн вечером начин
- ает погоню за орками.\n\nИсточник: Прил. B.\n
- Дата по календарю Шира (Shire-reckoning). В кален
- даре телефона показана условно в тот же 
- день/месяц\; это не григорианский эквива
- лент.
+ ает погоню за орками.\n\nПо календарю Шира
+ : 26 февраля (Solmath)\, ТЭ 3019-02-26.\nВ григорианс
+ ком календаре: 17 февраля (пересчёт по При
+ ложению D: 9 января по Ширу ≈ 1 января\; Шир
+  опережает наш календарь примерно на 8–10
+  дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -881,17 +916,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0303-hornburg-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280303T090000
-DTEND:20280303T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280224T090000
+DTEND:20280224T091500
 SUMMARY:Канон · Битва при Хорнбурге · ТЭ 3019
 DESCRIPTION:Теоден отходит в Хельмову Падь\; на
  чинается битва при Хорнбурге\; энты заве
- ршают разорение Изенгарда.\n\nИсточник: П
- рил. B.\nДата по календарю Шира (Shire-reckoning). 
- В календаре телефона показана условно в 
- тот же день/месяц\; это не григорианский 
- эквивалент.
+ ршают разорение Изенгарда.\n\nПо календар
+ ю Шира: 3 марта (Rethe)\, ТЭ 3019-03-03.\nВ григориа
+ нском календаре: 24 февраля (пересчёт по П
+ риложению D: 9 января по Ширу ≈ 1 января\; Ш
+ ир опережает наш календарь примерно на 8
+ –10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -902,20 +938,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0315-pelennor-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280315T090000
-DTEND:20280315T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280308T090000
+DTEND:20280308T091500
 SUMMARY:Канон · Битва на Пеленнорских полях 
  · ТЭ 3019
 DESCRIPTION:Король-чародей сокрушает врата Ми
  нас Тирита\; Денетор сжигает себя\; на рас
  свете приходит помощь Рохана\; гибнет Те
  оден\; Эовин и Мерри ранят Короля-чародея
- \; Арагорн поднимает знамя Арвен.\n\nИсточ
- ник: Прил. B.\nДата по календарю Шира (Shire-rec
- koning). В календаре телефона показана усло
- вно в тот же день/месяц\; это не григориан
- ский эквивалент.
+ \; Арагорн поднимает знамя Арвен.\n\nПо кал
+ ендарю Шира: 15 марта (Rethe)\, ТЭ 3019-03-15.\nВ гри
+ горианском календаре: 8 марта (пересчёт п
+ о Приложению D: 9 января по Ширу ≈ 1 января
+ \; Шир опережает наш календарь примерно н
+ а 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -927,17 +964,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0325-ring-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280325T090000
-DTEND:20280325T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280318T090000
+DTEND:20280318T091500
 SUMMARY:Канон · Падение Саурона · ТЭ 3019
 DESCRIPTION:Фродо и Сэм достигают Саммат Наур\;
   Голлум падает в Огненную расселину вмес
- те с Кольцом\; Барад-дур разрушен.\n\nИсточ
- ник: ВК\; Прил. B.\nДата по календарю Шира (Sh
- ire-reckoning). В календаре телефона показана у
- словно в тот же день/месяц\; это не григор
- ианский эквивалент.
+ те с Кольцом\; Барад-дур разрушен.\n\nПо ка
+ лендарю Шира: 25 марта (Rethe)\, ТЭ 3019-03-25.\nВ гр
+ игорианском календаре: 18 марта (пересчёт
+  по Приложению D: 9 января по Ширу ≈ 1 янва
+ ря\; Шир опережает наш календарь примерн
+ о на 8–10 дней).\nИсточник: ВК\; Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -948,16 +986,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0501-coronation-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280501T090000
-DTEND:20280501T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280423T090000
+DTEND:20280423T091500
 SUMMARY:Канон · Коронование Элессара · ТЭ 3019
 DESCRIPTION:Коронование короля Элессара в Мин
  ас Тирите\; Элронд и Арвен выезжают из Ри
- венделла.\n\nИсточник: Прил. B.\nДата по кал
- ендарю Шира (Shire-reckoning). В календаре телеф
- она показана условно в тот же день/месяц\
- ; это не григорианский эквивалент.
+ венделла.\n\nПо календарю Шира: 1 мая (Thrimidge
+ )\, ТЭ 3019-05-01.\nВ григорианском календаре: 23
+  апреля (пересчёт по Приложению D: 9 январ
+ я по Ширу ≈ 1 января\; Шир опережает наш к
+ алендарь примерно на 8–10 дней).\nИсточник
+ : Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -969,16 +1009,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0625-white-tree-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280625T090000
-DTEND:20280625T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280616T090000
+DTEND:20280616T091500
 SUMMARY:Канон · Саженец Белого Древа · ТЭ 3019
 DESCRIPTION:Король Элессар находит саженец Бе
- лого Древа в горах Миндоллуина.\n\nИсточн
- ик: Прил. B.\nДата по календарю Шира (Shire-recko
- ning). В календаре телефона показана услов
- но в тот же день/месяц\; это не григорианс
- кий эквивалент.
+ лого Древа в горах Миндоллуина.\n\nПо кале
+ ндарю Шира: 25 июня (Forelithe)\, ТЭ 3019-06-25.\nВ гри
+ горианском календаре: 16 июня (пересчёт п
+ о Приложению D: 9 января по Ширу ≈ 1 января
+ \; Шир опережает наш календарь примерно н
+ а 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -989,18 +1030,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lore-0929-grey-havens-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
-DTSTART:20280929T090000
-DTEND:20280929T091500
+DTSTAMP:20270102T172028Z
+DTSTART:20280921T090000
+DTEND:20280921T091500
 SUMMARY:Канон · Кольценосцы отплывают из Сер
  ых Гаваней · ТЭ 3021
 DESCRIPTION:Фродо\, Бильбо\, Гэндальф\, Элронд\, 
  Галадриэль и Кирдан уходят на Запад\; фак
- тический конец Третьей эпохи.\n\nИсточник
- : Прил. B.\nДата по календарю Шира (Shire-reckoning
- ). В календаре телефона показана условно 
- в тот же день/месяц\; это не григориански
- й эквивалент.
+ тический конец Третьей эпохи.\n\nПо кален
+ дарю Шира: 29 сентября (Halimath)\, ТЭ 3021-09-29.\nВ 
+ григорианском календаре: 21 сентября (пер
+ есчёт по Приложению D: 9 января по Ширу ≈ 1
+  января\; Шир опережает наш календарь при
+ мерно на 8–10 дней).\nИсточник: Прил. B.
 CATEGORIES:КАНОН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1012,15 +1054,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0103-birth-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280103T090000
 DTEND:20280103T091500
 SUMMARY:Толкин · Рождение Дж. Р. Р. Толкина · 18
  92
 DESCRIPTION:Джон Рональд Руэл Толкин родился в
   Блумфонтейне (Оранжевая Свободная Респ
- ублика\, ныне ЮАР).\n\nИсточник: Tolkien Gateway\, J.
- R.R. Tolkien Timeline\; The Tolkien Society Timeline.\nГод: 1892.\nhttp
+ ублика\, ныне ЮАР).\n\nГод: 1892.\nИсточник: Tolki
+ en Gateway\, J.R.R. Tolkien Timeline\; The Tolkien Society Timeline.\nhttp
  s://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1033,15 +1075,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0101-cbe-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280101T090000
 DTEND:20280101T091500
 SUMMARY:Толкин · Толкин — командор ордена Бр
  итанской империи (CBE) · 1972
 DESCRIPTION:В новогоднем списке наград Толкин 
  удостоен звания командора ордена Британ
- ской империи.\n\nИсточник: The Tolkien Society Timeline
- .\nГод: 1972.\nhttps://www.tolkiensociety.org/discover/timeline
+ ской империи.\n\nГод: 1972.\nИсточник: The Tolkien S
+ ociety Timeline.\nhttps://www.tolkiensociety.org/discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1053,15 +1095,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0322-wedding-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280322T090000
 DTEND:20280322T091500
 SUMMARY:Толкин · Свадьба Толкина и Эдит Брэт
  т · 1916
 DESCRIPTION:Джон Рональд и Эдит Брэтт венчаютс
  я в Уорике\; вскоре Толкин отправится во 
- Францию.\n\nИсточник: The Tolkien Society Timeline\; Tolkie
- n Gateway\, Edith Tolkien.\nГод: 1916.\nhttps://www.tolkiensociety.org/
+ Францию.\n\nГод: 1916.\nИсточник: The Tolkien Society Ti
+ meline\; Tolkien Gateway\, Edith Tolkien.\nhttps://www.tolkiensociety.org/
  discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1074,14 +1116,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0701-somme-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280701T090000
 DTEND:20280701T091500
 SUMMARY:Толкин · Начало битвы на Сомме · 1916
 DESCRIPTION:Толкин служит офицером связи в 11-м 
  батальоне ланкаширских фузилёров на Сом
- ме с июля по октябрь 1916 года.\n\nИсточник: T
- he Tolkien Society Timeline\; Imperial War Museums.\nГод: 1916.\nhttps:
+ ме с июля по октябрь 1916 года.\n\nГод: 1916.\nИс
+ точник: The Tolkien Society Timeline\; Imperial War Museums.\nhttps:
  //www.tolkiensociety.org/discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1093,15 +1135,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0729-fotr-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280729T090000
 DTEND:20280729T091500
 SUMMARY:Толкин · «Братство Кольца» — первое 
  издание · 1954
 DESCRIPTION:George Allen & Unwin публикует первый том «
- Властелина колец» в Великобритании.\n\nИс
- точник: Tolkien Gateway\, The Lord of the Rings\; J.R.R. Tolkien Tim
- eline.\nГод: 1954.\nhttps://tolkiengateway.net/wiki/J.R.R._Tolkien_Time
+ Властелина колец» в Великобритании.\n\nГо
+ д: 1954.\nИсточник: Tolkien Gateway\, The Lord of the Rings\; J.R
+ .R. Tolkien Timeline.\nhttps://tolkiengateway.net/wiki/J.R.R._Tolkien_Time
  line
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1114,14 +1156,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0902-death-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280902T090000
 DTEND:20280902T091500
 SUMMARY:Толкин · Смерть Дж. Р. Р. Толкина · 1973
 DESCRIPTION:Толкин умирает в Борнмуте в возрас
  те 81 года\; похоронен в Оксфорде рядом с Э
- дит.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeline\; T
- he Tolkien Estate.\nГод: 1973.\nhttps://tolkiengateway.net/wiki/J.R.R._
+ дит.\n\nГод: 1973.\nИсточник: Tolkien Gateway\, J.R.R. Tolki
+ en Timeline\; The Tolkien Estate.\nhttps://tolkiengateway.net/wiki/J.R.R._
  Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1133,15 +1175,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0915-silmarillion-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280915T090000
 DTEND:20280915T091500
 SUMMARY:Толкин · «Сильмариллион» — первое и
  здание · 1977
 DESCRIPTION:Посмертно выходит «Сильмариллион
  » под редакцией Кристофера Толкина (George A
- llen & Unwin).\n\nИсточник: Tolkien Gateway\, The Silmarillion\; T
- he Tolkien Society Timeline.\nГод: 1977.\nhttps://tolkiengateway.net/wi
+ llen & Unwin).\n\nГод: 1977.\nИсточник: Tolkien Gateway\, The S
+ ilmarillion\; The Tolkien Society Timeline.\nhttps://tolkiengateway.net/wi
  ki/The_Silmarillion
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1154,15 +1196,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-0921-hobbit-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20280921T090000
 DTEND:20280921T091500
 SUMMARY:Толкин · «Хоббит» — первое издание ·
   1937
 DESCRIPTION:George Allen & Unwin публикует «Хоббита»\; к
  нигу ждёт успех\, и издатель просит продо
- лжение.\n\nИсточник: Tolkien Gateway\, J.R.R. Tolkien Timeli
- ne\; The Tolkien Society Timeline.\nГод: 1937.\nhttps://tolkiengateway.
+ лжение.\n\nГод: 1937.\nИсточник: Tolkien Gateway\, J.R.R.
+  Tolkien Timeline\; The Tolkien Society Timeline.\nhttps://tolkiengateway.
  net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1175,14 +1217,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1002-unfinished-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281002T090000
 DTEND:20281002T091500
 SUMMARY:Толкин · «Неоконченные предания» — 
  первое издание · 1980
 DESCRIPTION:Выходит сборник «Unfinished Tales of Númenor an
  d Middle-earth» под редакцией Кристофера Толки
- на.\n\nИсточник: The Tolkien Society Timeline.\nГод: 1980.\nh
+ на.\n\nГод: 1980.\nИсточник: The Tolkien Society Timeline.\nh
  ttps://www.tolkiensociety.org/discover/timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1195,14 +1237,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1010-farmer-giles-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281020T090000
 DTEND:20281020T091500
 SUMMARY:Толкин · «Фермер Джайлс из Хэма» · 1949
 DESCRIPTION:Выходит сказка «Farmer Giles of Ham» с иллю
- страциями Полин Бэйнс.\n\nИсточник: Tolkien Boo
- ks Database\, First Published\; The Tolkien Society\, Books by Tolkien.\n
- Год: 1949.\nhttps://www.tolkiensociety.org/discover/books-by-tolkien
+ страциями Полин Бэйнс.\n\nГод: 1949.\nИсточни
+ к: Tolkien Books Database\, First Published\; The Tolkien Society\, Books
+  by Tolkien.\nhttps://www.tolkiensociety.org/discover/books-by-tolkien
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1214,15 +1256,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1020-rotk-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281020T090000
 DTEND:20281020T091500
 SUMMARY:Толкин · «Возвращение короля» — пер
  вое издание · 1955
 DESCRIPTION:Завершающий том «Властелина колец
  » выходит в Великобритании с приложения
- ми и картами.\n\nИсточник: Tolkien Gateway\, The Lord of
-  the Rings\; J.R.R. Tolkien Timeline.\nГод: 1955.\nhttps://tolkiengatew
+ ми и картами.\n\nГод: 1955.\nИсточник: Tolkien Gatewa
+ y\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nhttps://tolkiengatew
  ay.net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1235,15 +1277,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1027-second-edition-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281027T090000
 DTEND:20281027T091500
 SUMMARY:Толкин · Второе издание «Властелина 
  колец» · 1966
 DESCRIPTION:Выходит второе\, пересмотренное из
  дание романа\; в него включено «Предисло
- вие ко второму изданию».\n\nИсточник: Tolkien 
- Gateway\, 1966.\nГод: 1966.\nhttps://tolkiengateway.net/wiki/1966
+ вие ко второму изданию».\n\nГод: 1966.\nИсточ
+ ник: Tolkien Gateway\, 1966.\nhttps://tolkiengateway.net/wiki/1966
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1255,14 +1297,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1111-tt-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281111T090000
 DTEND:20281111T091500
 SUMMARY:Толкин · «Две крепости» — первое изд
  ание · 1954
 DESCRIPTION:В Великобритании выходит второй т
- ом «Властелина колец».\n\nИсточник: Tolkien Gat
- eway\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nГод: 1954.\nht
+ ом «Властелина колец».\n\nГод: 1954.\nИсточни
+ к: Tolkien Gateway\, The Lord of the Rings\; J.R.R. Tolkien Timeline.\nht
  tps://tolkiengateway.net/wiki/J.R.R._Tolkien_Timeline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1275,15 +1317,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1115-bakshi-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281115T090000
 DTEND:20281115T091500
 SUMMARY:Толкин · Анимационный «Властелин ко
  лец» Ральфа Бакши · 1978
 DESCRIPTION:В США выходит полнометражный аним
  ационный фильм Ральфа Бакши по первому т
- ому и началу второго.\n\nИсточник: The Tolkien So
- ciety Timeline.\nГод: 1978.\nhttps://www.tolkiensociety.org/discover/ti
+ ому и началу второго.\n\nГод: 1978.\nИсточник:
+  The Tolkien Society Timeline.\nhttps://www.tolkiensociety.org/discover/ti
  meline
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
@@ -1296,14 +1338,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:real-1129-edith-2028@calendars.middleearthdays
-DTSTAMP:20270102T130503Z
+DTSTAMP:20270102T172028Z
 DTSTART:20281129T090000
 DTEND:20281129T091500
 SUMMARY:Толкин · Смерть Эдит Толкин · 1971
 DESCRIPTION:Эдит Мэри Толкин умирает в Борнмут
  е в возрасте 82 лет\; на надгробии начерта
- но имя «Лутиэн».\n\nИсточник: The Tolkien Estate Time
- line\; Tolkien Gateway\, Edith Tolkien.\nГод: 1971.\nhttps://www.tolkie
+ но имя «Лутиэн».\n\nГод: 1971.\nИсточник: The Tolk
+ ien Estate Timeline\; Tolkien Gateway\, Edith Tolkien.\nhttps://www.tolkie
  nestate.com/life/timeline-1950-2018
 CATEGORIES:ТОЛКИН
 TRANSP:TRANSPARENT
