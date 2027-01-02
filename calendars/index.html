@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Календари Средиземья</title>
+<meta name="description" content="Подписные календари Средиземья: события канона по календарю Шира и реальные даты Дж. Р. Р. Толкина. Добавьте .ics-фид в календарь телефона.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Календари Средиземья">
+<meta property="og:description" content="События канона и реальные даты Толкина — подписка в календарь телефона в один клик.">
+<meta name="twitter:card" content="summary">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{
+  --bg:var(--tg-theme-bg-color,#f6f1e7);--bg2:var(--tg-theme-secondary-bg-color,#ece4d3);
+  --text:var(--tg-theme-text-color,#2b2418);--hint:var(--tg-theme-hint-color,#8a7d66);
+  --link:var(--tg-theme-link-color,#8a6a1f);--btn:var(--tg-theme-button-color,#8a6a1f);
+  --btn-text:var(--tg-theme-button-text-color,#fff);--section:var(--tg-theme-section-bg-color,var(--bg));
+  --gold:#b8923a;--radius:14px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg2);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 14px 0;border-bottom:1px solid color-mix(in srgb,var(--hint) 25%,transparent)}
+h1{margin:0;font:600 18px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.3px;display:flex;align-items:center;gap:8px}
+h1 .ring{width:20px;height:20px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 6px color-mix(in srgb,var(--gold) 60%,transparent)}
+.sub{color:var(--hint);font-size:12.5px;margin:3px 0 8px}
+.tabs{display:flex;gap:4px}
+.tab{flex:1;border:0;background:none;color:var(--hint);padding:9px 0 10px;font:600 14px inherit;border-bottom:2px solid transparent;cursor:pointer}
+.tab.on{color:var(--text);border-color:var(--gold)}
+main{padding:12px 12px 64px;max-width:640px;margin:0 auto}
+.chips{display:flex;gap:6px;padding-bottom:4px;flex-wrap:wrap}
+.chip{border:1px solid color-mix(in srgb,var(--hint) 35%,transparent);background:var(--section);color:var(--text);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}
+.chip.on{background:var(--btn);color:var(--btn-text);border-color:var(--btn)}
+.chip .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;background:currentColor;opacity:.65}
+.card{background:var(--section);border-radius:var(--radius);padding:12px 13px;margin:8px 0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.when{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--hint)}
+.badge{font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--bg2);white-space:nowrap;font-weight:600}
+.b-lore{background:#e9dcff;color:#5a3e9a}.b-real{background:#dff3e6;color:#22693f}
+.title{font:600 16.5px/1.25 Georgia,"Times New Roman",serif;margin:5px 0 3px}
+.summary{font-size:14px;margin:2px 0 6px}
+.meta{font-size:12px;color:var(--hint)}
+.empty{color:var(--hint);text-align:center;padding:26px 10px}
+.today{border:1px solid var(--gold)}
+.soon{color:#8a5a00;font-weight:600}
+.feed{background:var(--section);border-radius:var(--radius);padding:13px;margin:10px 0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.feed h3{margin:0 0 2px;font:600 16px Georgia,serif}
+.feed p{margin:3px 0 9px;font-size:13px;color:var(--hint)}
+.feed .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.feed .acts .wide{grid-column:1 / -1}
+button.a{border:0;border-radius:12px;padding:11px 8px;font:600 14px inherit;cursor:pointer;background:var(--bg2);color:var(--text)}
+button.a.primary{background:var(--btn);color:var(--btn-text)}
+button.a:disabled{opacity:.55}
+.hint{font-size:12.5px;color:var(--hint);margin:8px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(30,25,15,.92);color:#fff;padding:9px 14px;border-radius:10px;font-size:14px;z-index:20;display:none;max-width:90%}
+.teaser{display:flex;align-items:center;gap:10px;background:var(--section);border-radius:var(--radius);padding:12px 13px;margin:14px 0 4px;opacity:.8}
+.teaser b{font-size:14px}
+.teaser span{font-size:12px;color:var(--hint)}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="ring"></span>Календари Средиземья</h1>
+  <div class="sub" id="sub">Подпишитесь на события в календаре телефона</div>
+  <nav class="tabs">
+    <button class="tab on" data-tab="upcoming">Ближайшие</button>
+    <button class="tab" data-tab="subscribe">Подписка</button>
+  </nav>
+</header>
+<main id="main"></main>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+const tg = window.Telegram && window.Telegram.WebApp;
+const S = { data: null, tab: "upcoming", on: { lore: true, real: true } };
+const WD = ["вс","пн","вт","ср","чт","пт","сб"];
+const MON = ["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
+const $ = (s, r=document) => r.querySelector(s);
+function el(tag, attrs={}, ...kids){
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs)){
+    if (k === "class") e.className = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  return e;
+}
+function toast(t){ const x=$("#toast"); x.textContent=t; x.style.display="block"; clearTimeout(toast.t); toast.t=setTimeout(()=>x.style.display="none",2400); }
+function feedBase(){ return location.href.split("?")[0].split("#")[0].replace(/[^/]*$/, ""); }
+function feedUrl(name){ return feedBase() + name; }
+function webcal(name){ return feedUrl(name).replace(/^https?:/, "webcal:"); }
+function googleUrl(name){ return "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal(name)); }
+function copy(text){
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(()=>toast("Ссылка скопирована"), ()=>toast(text));
+  else { const t=el("textarea",{}); t.value=text; document.body.append(t); t.select(); try{document.execCommand("copy"); toast("Ссылка скопирована");}catch(e){toast(text);} t.remove(); }
+}
+function todayLocal(){ const d=new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+function nextOccurrence(ev){
+  const t = todayLocal();
+  for (let y = t.getFullYear(); y <= t.getFullYear() + 1; y++){
+    const d = new Date(y, ev.month - 1, ev.day);
+    if (d.getMonth() !== ev.month - 1) continue; // напр. 29/30 февраля
+    if (d >= t) return d;
+  }
+  return null;
+}
+function daysDiff(d){ return Math.round((d - todayLocal()) / 86400000); }
+function humanDate(d){
+  const diff = daysDiff(d);
+  if (diff === 0) return "сегодня";
+  if (diff === 1) return "завтра";
+  return `${WD[d.getDay()]}, ${d.getDate()} ${MON[d.getMonth()]}` + (d.getFullYear() !== todayLocal().getFullYear() ? " " + d.getFullYear() : "");
+}
+function renderUpcoming(){
+  const events = S.data.events.filter(e => S.on[e.calendar]);
+  const rows = events.map(ev => ({ev, d: nextOccurrence(ev)})).filter(r => r.d && daysDiff(r.d) <= 120)
+    .sort((a,b) => a.d - b.d || a.ev.calendar.localeCompare(b.ev.calendar));
+  const out = [];
+  out.push(el("div",{class:"chips"},
+    ...Object.entries(S.data.calendars).map(([k,c]) =>
+      el("button",{class:"chip"+(S.on[k]?" on":""), onclick:()=>{ S.on[k]=!S.on[k]; render(); }},
+        el("span",{class:"dot"}), c.short))));
+  if (!rows.length) out.push(el("div",{class:"empty"},"В ближайшие 4 месяца событий нет. Попробуйте включить оба календаря."));
+  let lastDay = "";
+  for (const {ev, d} of rows){
+    const dayKey = d.toDateString();
+    if (dayKey !== lastDay){
+      lastDay = dayKey;
+      const diff = daysDiff(d);
+      out.push(el("div",{class:"hint",style:"margin:14px 2px 2px;font-weight:600;color:var(--text)"}, humanDate(d) + (diff===0?"":" · через " + diff + " дн.")));
+    }
+    const tag = S.data.calendars[ev.calendar].short;
+    const yr = ev.year_label || String(ev.year || "");
+    out.push(el("div",{class:"card"+(daysDiff(d)===0?" today":"")},
+      el("div",{class:"when"},
+        el("span",{class:"badge b-"+ev.calendar}, tag),
+        el("span",{}, yr),
+        daysDiff(d)<=7 ? el("span",{class:"soon"}, "скоро") : null),
+      el("div",{class:"title"}, ev.title),
+      el("div",{class:"summary"}, ev.summary),
+      el("div",{class:"meta"}, "Источник: " + ev.source + (ev.calendar==="lore" ? " · дата по календарю Шира (показана условно день-в-день)" : ""))));
+  }
+  return out;
+}
+function feedCard(title, desc, file, primary){
+  return el("div",{class:"feed"},
+    el("h3",{}, title),
+    el("p",{}, desc),
+    el("div",{class:"acts"},
+      el("button",{class:"a"+(primary?" primary":""), onclick:()=>{ location.href = webcal(file); }}, "iPhone / Apple"),
+      el("button",{class:"a", onclick:()=>{ window.open(googleUrl(file), "_blank"); }}, "Google Календарь"),
+      el("button",{class:"a wide", onclick:()=>copy(feedUrl(file))}, "Скопировать ссылку .ics")));
+}
+function renderSubscribe(){
+  const c = S.data.calendars;
+  const out = [];
+  out.push(el("div",{class:"hint"}, "Подписка — это ссылка на .ics-фид. Добавьте её один раз в календарь телефона: события и напоминания будут обновляться автоматически. Напоминание по умолчанию — в 09:00 по местному времени в день события."));
+  out.push(feedCard("Оба календаря", "Канон Средиземья + реальные даты Толкина в одном фиде.", "all.ics", true));
+  out.push(feedCard(c.lore.name, c.lore.desc, "lore.ics", false));
+  out.push(feedCard(c.real.name, c.real.desc, "real.ics", false));
+  out.push(el("div",{class:"hint"},
+    "iPhone / iPad: кнопка «iPhone / Apple» откроет Календарь. Android: в Google Календаре выберите «Добавить по URL» и вставьте скопированную ссылку (или откройте «Google Календарь»). На компьютере ссылку .ics можно открыть в Outlook / Thunderbird."));
+  out.push(el("div",{class:"teaser"},
+    el("div",{}, el("b",{},"Напоминания в Telegram"), el("br"), el("span",{},"Скоро: сообщение от бота в день события — по желанию, в дополнение к .ics."))));
+  return out;
+}
+function render(){
+  const main = $("#main");
+  if (!S.data){ main.replaceChildren(el("div",{class:"empty"},"Загружаю…")); return; }
+  if (S.tab === "upcoming") main.replaceChildren(...renderUpcoming());
+  else main.replaceChildren(...renderSubscribe());
+}
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+  S.tab = b.dataset.tab;
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+  render(); window.scrollTo(0,0);
+}));
+if (tg){ tg.ready(); tg.expand(); }
+fetch("events.json", {cache:"no-store"})
+  .then(r => { if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then(j => { S.data = j; render(); })
+  .catch(e => { $("#main").replaceChildren(el("div",{class:"empty"},"Не удалось загрузить события: " + e.message)); });
+</script>
+</body>
+</html>
