@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "updated": "2027-01-02",
-  "note": "Прототип данных. Канон — по chronology.md, даты в календаре Шира (НЕ григорианский эквивалент; показаны условно в тот же день/месяц, помечены shire=true). Реальные даты — по Tolkien Gateway / The Tolkien Society / The Tolkien Estate; ключевые даты сверены Бильбо по Carpenter, Hammond & Anderson, Tolkien Society. Перед публикацией каждую дату подтверждает Бильбо.",
+  "note": "События канона пересчитаны из календаря Шира в григорианский (Приложение D: 9 января по Ширу ≈ 1 января); исходная дата Шира — в поле shire.",
   "calendars": {
     "lore": {
       "name": "Канон Средиземья",
       "short": "Канон",
-      "desc": "События Войны Кольца и истории Средиземья по датам календаря Шира (как в @MiddleEarthDays)."
+      "desc": "События Средиземья по календарю Шира, пересчитанные в григорианский календарь (9 января по Ширу ≈ 1 января); исходная дата Шира указана в описании события."
     },
     "real": {
       "name": "Реальный Толкин",
@@ -18,194 +18,354 @@
     {
       "id": "lore-0922-birthdays",
       "calendar": "lore",
-      "month": 9,
-      "day": 22,
       "year_label": "ТЭ 3001 / 3018",
       "title": "Дни рождения Бильбо и Фродо",
       "summary": "Прощальный пир Бильбо в 3001 году: Кольцо переходит к Фродо. В 3018-м — 128-й день рождения Бильбо и 50-летие Фродо; вечером назгул достигают Сарн-брода.",
       "source": "Прил. B; ВК",
       "chronology": "ТЭ 3001; ТЭ 3018-09-22",
-      "shire": true
+      "shire_month": 9,
+      "shire_day": 22,
+      "month": 9,
+      "day": 14,
+      "shire": {
+        "month": 9,
+        "day": 22,
+        "special": null,
+        "label": "22 сентября (Halimath)",
+        "iso": "ТЭ 3001; ТЭ 3018-09-22"
+      },
+      "gregorian_label": "14 сентября",
+      "year_shift": 0
     },
     {
       "id": "lore-0923-departure",
       "calendar": "lore",
-      "month": 9,
-      "day": 23,
       "year_label": "ТЭ 3018",
       "title": "Фродо покидает Бэг Энд",
       "summary": "Четверо назгул входят в Шир до зари; Камул ночью приходит в Хоббитон; Фродо, Сэм и Пиппин уходят из Бэг Энда.",
       "source": "Прил. B",
       "chronology": "ТЭ 3018-09-23",
-      "shire": true
+      "shire_month": 9,
+      "shire_day": 23,
+      "month": 9,
+      "day": 15,
+      "shire": {
+        "month": 9,
+        "day": 23,
+        "special": null,
+        "label": "23 сентября (Halimath)",
+        "iso": "ТЭ 3018-09-23"
+      },
+      "gregorian_label": "15 сентября",
+      "year_shift": 0
     },
     {
       "id": "lore-0929-bree",
       "calendar": "lore",
-      "month": 9,
-      "day": 29,
       "year_label": "ТЭ 3018",
       "title": "Встреча с Арагорном в Бри",
       "summary": "Фродо ночью приходит в Бри и встречает Бродяжника — Арагорна, сына Араторна.",
       "source": "Прил. B",
       "chronology": "ТЭ 3018-09-29",
-      "shire": true
+      "shire_month": 9,
+      "shire_day": 29,
+      "month": 9,
+      "day": 21,
+      "shire": {
+        "month": 9,
+        "day": 29,
+        "special": null,
+        "label": "29 сентября (Halimath)",
+        "iso": "ТЭ 3018-09-29"
+      },
+      "gregorian_label": "21 сентября",
+      "year_shift": 0
     },
     {
       "id": "lore-1020-bruinen",
       "calendar": "lore",
-      "month": 10,
-      "day": 20,
       "year_label": "ТЭ 3018",
       "title": "Брод через Бруинен",
       "summary": "Бегство к броду; Элронд и Гэндальф поднимают паводок, и кони назгул погибают в воде.",
       "source": "Прил. B; ВК",
       "chronology": "ТЭ 3018-10-20",
-      "shire": true
+      "shire_month": 10,
+      "shire_day": 20,
+      "month": 10,
+      "day": 12,
+      "shire": {
+        "month": 10,
+        "day": 20,
+        "special": null,
+        "label": "20 октября (Winterfilth)",
+        "iso": "ТЭ 3018-10-20"
+      },
+      "gregorian_label": "12 октября",
+      "year_shift": 0
     },
     {
       "id": "lore-1025-council",
       "calendar": "lore",
-      "month": 10,
-      "day": 25,
       "year_label": "ТЭ 3018",
       "title": "Совет Элронда",
       "summary": "На Совете в Ривенделле решено уничтожить Единое Кольцо в Ородруине.",
       "source": "Прил. B; ВК",
       "chronology": "ТЭ 3018-10-25",
-      "shire": true
+      "shire_month": 10,
+      "shire_day": 25,
+      "month": 10,
+      "day": 17,
+      "shire": {
+        "month": 10,
+        "day": 25,
+        "special": null,
+        "label": "25 октября (Winterfilth)",
+        "iso": "ТЭ 3018-10-25"
+      },
+      "gregorian_label": "17 октября",
+      "year_shift": 0
     },
     {
       "id": "lore-1225-rivendell",
       "calendar": "lore",
-      "month": 12,
-      "day": 25,
       "year_label": "ТЭ 3018",
       "title": "Братство выходит из Ривенделла",
       "summary": "На закате Братство Кольца покидает Ривенделл и начинает путь на юг.",
       "source": "Прил. B",
       "chronology": "ТЭ 3018-12-25",
-      "shire": true
+      "shire_month": 12,
+      "shire_day": 25,
+      "month": 12,
+      "day": 16,
+      "shire": {
+        "month": 12,
+        "day": 25,
+        "special": null,
+        "label": "25 декабря (Foreyule)",
+        "iso": "ТЭ 3018-12-25"
+      },
+      "gregorian_label": "16 декабря",
+      "year_shift": 0
     },
     {
       "id": "lore-0113-moria-gates",
       "calendar": "lore",
-      "month": 1,
-      "day": 13,
       "year_label": "ТЭ 3019",
       "title": "Западные врата Мории",
       "summary": "На рассвете — нападение варгов; к ночи Братство у западных врат Мории; Голлум начинает выслеживать Кольценосца.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-01-13",
-      "shire": true
+      "shire_month": 1,
+      "shire_day": 13,
+      "month": 1,
+      "day": 5,
+      "shire": {
+        "month": 1,
+        "day": 13,
+        "special": null,
+        "label": "13 января (Afteryule)",
+        "iso": "ТЭ 3019-01-13"
+      },
+      "gregorian_label": "5 января",
+      "year_shift": 0
     },
     {
       "id": "lore-0115-khazad-dum",
       "calendar": "lore",
-      "month": 1,
-      "day": 15,
       "year_label": "ТЭ 3019",
       "title": "Мост Казад-дума",
       "summary": "Гэндальф сражается с балрогом на мосту и падает в бездну; к поздней ночи Братство достигает Нимродели.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-01-15",
-      "shire": true
+      "shire_month": 1,
+      "shire_day": 15,
+      "month": 1,
+      "day": 7,
+      "shire": {
+        "month": 1,
+        "day": 15,
+        "special": null,
+        "label": "15 января (Afteryule)",
+        "iso": "ТЭ 3019-01-15"
+      },
+      "gregorian_label": "7 января",
+      "year_shift": 0
     },
     {
       "id": "lore-0125-balrog",
       "calendar": "lore",
-      "month": 1,
-      "day": 25,
       "year_label": "ТЭ 3019",
       "title": "Гибель Гэндальфа на Зиракзигиле",
       "summary": "Гэндальф низвергает балрога и сам умирает; тело лежит на вершине.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-01-25",
-      "shire": true
+      "shire_month": 1,
+      "shire_day": 25,
+      "month": 1,
+      "day": 17,
+      "shire": {
+        "month": 1,
+        "day": 25,
+        "special": null,
+        "label": "25 января (Afteryule)",
+        "iso": "ТЭ 3019-01-25"
+      },
+      "gregorian_label": "17 января",
+      "year_shift": 0
     },
     {
       "id": "lore-0226-boromir",
       "calendar": "lore",
-      "month": 2,
-      "day": 26,
       "year_label": "ТЭ 3019",
       "title": "Распад Братства и гибель Боромира",
       "summary": "Мерри и Пиппин в плену; Фродо и Сэм уходят на восток; Арагорн вечером начинает погоню за орками.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-02-26",
-      "shire": true
+      "shire_month": 2,
+      "shire_day": 26,
+      "month": 2,
+      "day": 17,
+      "shire": {
+        "month": 2,
+        "day": 26,
+        "special": null,
+        "label": "26 февраля (Solmath)",
+        "iso": "ТЭ 3019-02-26"
+      },
+      "gregorian_label": "17 февраля",
+      "year_shift": 0
     },
     {
       "id": "lore-0303-hornburg",
       "calendar": "lore",
-      "month": 3,
-      "day": 3,
       "year_label": "ТЭ 3019",
       "title": "Битва при Хорнбурге",
       "summary": "Теоден отходит в Хельмову Падь; начинается битва при Хорнбурге; энты завершают разорение Изенгарда.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-03-03",
-      "shire": true
+      "shire_month": 3,
+      "shire_day": 3,
+      "month": 2,
+      "day": 24,
+      "shire": {
+        "month": 3,
+        "day": 3,
+        "special": null,
+        "label": "3 марта (Rethe)",
+        "iso": "ТЭ 3019-03-03"
+      },
+      "gregorian_label": "24 февраля",
+      "year_shift": 0
     },
     {
       "id": "lore-0315-pelennor",
       "calendar": "lore",
-      "month": 3,
-      "day": 15,
       "year_label": "ТЭ 3019",
       "title": "Битва на Пеленнорских полях",
       "summary": "Король-чародей сокрушает врата Минас Тирита; Денетор сжигает себя; на рассвете приходит помощь Рохана; гибнет Теоден; Эовин и Мерри ранят Короля-чародея; Арагорн поднимает знамя Арвен.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-03-15",
-      "shire": true
+      "shire_month": 3,
+      "shire_day": 15,
+      "month": 3,
+      "day": 8,
+      "shire": {
+        "month": 3,
+        "day": 15,
+        "special": null,
+        "label": "15 марта (Rethe)",
+        "iso": "ТЭ 3019-03-15"
+      },
+      "gregorian_label": "8 марта",
+      "year_shift": 0
     },
     {
       "id": "lore-0325-ring",
       "calendar": "lore",
-      "month": 3,
-      "day": 25,
       "year_label": "ТЭ 3019",
       "title": "Падение Саурона",
       "summary": "Фродо и Сэм достигают Саммат Наур; Голлум падает в Огненную расселину вместе с Кольцом; Барад-дур разрушен.",
       "source": "ВК; Прил. B",
       "chronology": "ТЭ 3019-03-25",
-      "shire": true
+      "shire_month": 3,
+      "shire_day": 25,
+      "month": 3,
+      "day": 18,
+      "shire": {
+        "month": 3,
+        "day": 25,
+        "special": null,
+        "label": "25 марта (Rethe)",
+        "iso": "ТЭ 3019-03-25"
+      },
+      "gregorian_label": "18 марта",
+      "year_shift": 0
     },
     {
       "id": "lore-0501-coronation",
       "calendar": "lore",
-      "month": 5,
-      "day": 1,
       "year_label": "ТЭ 3019",
       "title": "Коронование Элессара",
       "summary": "Коронование короля Элессара в Минас Тирите; Элронд и Арвен выезжают из Ривенделла.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-05-01",
-      "shire": true
+      "shire_month": 5,
+      "shire_day": 1,
+      "month": 4,
+      "day": 23,
+      "shire": {
+        "month": 5,
+        "day": 1,
+        "special": null,
+        "label": "1 мая (Thrimidge)",
+        "iso": "ТЭ 3019-05-01"
+      },
+      "gregorian_label": "23 апреля",
+      "year_shift": 0
     },
     {
       "id": "lore-0625-white-tree",
       "calendar": "lore",
-      "month": 6,
-      "day": 25,
       "year_label": "ТЭ 3019",
       "title": "Саженец Белого Древа",
       "summary": "Король Элессар находит саженец Белого Древа в горах Миндоллуина.",
       "source": "Прил. B",
       "chronology": "ТЭ 3019-06-25",
-      "shire": true
+      "shire_month": 6,
+      "shire_day": 25,
+      "month": 6,
+      "day": 16,
+      "shire": {
+        "month": 6,
+        "day": 25,
+        "special": null,
+        "label": "25 июня (Forelithe)",
+        "iso": "ТЭ 3019-06-25"
+      },
+      "gregorian_label": "16 июня",
+      "year_shift": 0
     },
     {
       "id": "lore-0929-grey-havens",
       "calendar": "lore",
-      "month": 9,
-      "day": 29,
       "year_label": "ТЭ 3021",
       "title": "Кольценосцы отплывают из Серых Гаваней",
       "summary": "Фродо, Бильбо, Гэндальф, Элронд, Галадриэль и Кирдан уходят на Запад; фактический конец Третьей эпохи.",
       "source": "Прил. B",
       "chronology": "ТЭ 3021-09-29",
-      "shire": true
+      "shire_month": 9,
+      "shire_day": 29,
+      "month": 9,
+      "day": 21,
+      "shire": {
+        "month": 9,
+        "day": 29,
+        "special": null,
+        "label": "29 сентября (Halimath)",
+        "iso": "ТЭ 3021-09-29"
+      },
+      "gregorian_label": "21 сентября",
+      "year_shift": 0
     },
     {
       "id": "real-0103-birth",
